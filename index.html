@@ -1,1090 +1,729 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="es">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Turismo MKT — Ecosistema Integral 360°: Captación, Asistentes Inteligentes y Equipo Humano 24/7</title>
-    <meta name="description"
-        content="Ecosistema Integral 360° para Hoteles, Posadas, Agencias, Receptivos y Excursiones: Meta Ads + CAPI, Asistentes Inteligentes 24/7 + Equipo humano de soporte y cierre, sin permanencia ni cargas laborales." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Turismo MKT — Ecosistema Integral 360° para Turismo" />
-    <meta property="og:description"
-        content="Ecosistema Integral 360° para Hoteles, Posadas, Agencias, Receptivos y Excursiones. Captación Meta CAPI, atención 24/7 con equipo humano y reservas directas todo el año." />
-    <meta property="og:image" content="logo-turismomkt.png" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TMKT — Captação e Vendas em Espanhol para Experiências e Receptivos</title>
+  <meta name="description" content="Atraia turistas hispânicos e nacionais antes mesmo de chegarem ao destino. Meta Ads, Google Ads, Landing Pages em espanhol nativo e fechamento opcional pela nossa equipe." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="alternate icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #071933;
+      --navy-2: #0b2d59;
+      --blue: #0077b6;
+      --cyan: #38bdf8;
+      --amber: #fbbf24;
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; color: var(--text); background: var(--white); line-height: 1.55; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
 
-    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=6" />
-    <link rel="shortcut icon" href="favicon.ico?v=6" />
-    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=6" />
+    /* Navbar */
+    .nav { position: sticky; top: 0; z-index: 50; background: rgba(7, 25, 51, 0.96); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 11px; color: #fff; font-weight: 800; font-size: 19px; letter-spacing: -0.3px; white-space: nowrap; }
+    .brand img { width: 38px; height: 38px; object-fit: contain; border-radius: 8px; }
+    .brand span { color: var(--cyan); }
+    .nav-links { display: flex; gap: 22px; color: #cbd5e1; font-size: 13.5px; font-weight: 500; }
+    .nav-links a:hover { color: #fff; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 14px; cursor: pointer; border: none; transition: transform .15s ease, opacity .15s ease; }
+    .btn:hover { transform: translateY(-1px); opacity: .95; }
+    .btn-primary { background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%); color: #fff; box-shadow: 0 8px 22px rgba(0, 180, 216, 0.28); }
+    .btn-outline { background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.22); }
+    .btn-sm { padding: 9px 16px; font-size: 13px; }
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    /* Hero */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(135deg, rgba(7, 25, 51, 0.93) 0%, rgba(11, 45, 89, 0.87) 60%, rgba(0, 119, 182, 0.82) 100%),
+        url('https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      color: #fff;
+      padding: 64px 0 58px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
+    .badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(56, 189, 248, 0.45); color: #bae6fd; padding: 5px 13px; border-radius: 99px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 18px; }
+    .hero h1 { font-size: clamp(29px, 4vw, 40px); line-height: 1.12; font-weight: 900; letter-spacing: -0.8px; margin-bottom: 18px; text-wrap: balance; }
+    .hero h1 span { color: var(--cyan); }
+    .hero p.lead { font-size: 16.5px; color: #dbeafe; margin-bottom: 24px; max-width: 590px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .flags { display: flex; flex-wrap: wrap; gap: 7px; font-size: 12.5px; color: #cbd5e1; align-items: center; }
+    .flag-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.16); padding: 4px 10px; border-radius: 8px; color: #f1f5f9; font-weight: 600; font-size: 12px; }
+    .flag-pill img { width: 16px; height: 12px; object-fit: cover; border-radius: 2px; }
+    .flag-pill.br { border-color: rgba(56, 189, 248, 0.5); background: rgba(56, 189, 248, 0.16); }
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        sand: "#FAF8F5",
-                        sandDark: "#F1ECE4",
-                        ink: "#0B1B2B",
-                        inkSoft: "#334155",
-                        tealBrand: "#0F766E",
-                        tealLight: "#CCFBF1",
-                        amberBrand: "#D97706",
-                    },
-                    fontFamily: {
-                        sans: ["Inter", "sans-serif"],
-                        heading: ["Plus Jakarta Sans", "sans-serif"],
-                        serif: ["Instrument Serif", "serif"],
-                    },
-                },
-            },
-        };
-    </script>
+    /* Form card in Hero */
+    .form-card { background: #fff; color: var(--text); border-radius: 16px; padding: 26px; box-shadow: 0 24px 50px rgba(0, 0, 0, 0.38); }
+    .form-card h3 { font-size: 19.5px; font-weight: 800; color: var(--navy); margin-bottom: 5px; }
+    .form-card p.sub { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 4px; }
+    .field input, .field select { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 13.5px; font-family: inherit; outline: none; transition: border-color .15s; background: #fff; }
+    .field input:focus, .field select:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.12); }
+    .form-submit { width: 100%; padding: 13px; font-size: 14.5px; margin-top: 6px; }
+    .form-note { font-size: 11.5px; color: #64748b; text-align: center; margin-top: 9px; }
+    .success-box { display: none; background: #ecfdf5; border: 1px solid #6ee7b7; border-radius: 12px; padding: 18px; text-align: center; color: #065f46; }
+    .success-box h4 { font-size: 17px; margin-bottom: 6px; }
 
-    <style>
-        body {
-            background-color: #FAF8F5;
-            color: #0B1B2B;
-            font-family: 'Inter', sans-serif;
-            overflow-x: hidden;
-        }
-        h1, h2, h3, h4, .font-heading {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-        }
-        .font-editorial {
-            font-family: 'Instrument Serif', serif;
-        }
-        .hero-overlay {
-            background: linear-gradient(120deg, rgba(11, 27, 43, 0.90) 0%, rgba(11, 27, 43, 0.78) 55%, rgba(15, 118, 110, 0.72) 100%);
-        }
-        .card-hover {
-            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-        }
-        .card-hover:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 40px -15px rgba(11, 27, 43, 0.12);
-        }
-        .tab-active {
-            background-color: #0B1B2B;
-            color: #FFFFFF;
-            border-color: #0B1B2B;
-        }
-        .lang-active {
-            background-color: #0F766E;
-            color: #FFFFFF;
-        }
-        @keyframes pulseSoft {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.45; }
-        }
-        .dot-live {
-            animation: pulseSoft 1.8s infinite;
-        }
-    </style>
+    /* Sections */
+    section { padding: 66px 0; }
+    .bg-soft { background: var(--bg); }
+    .bg-dark { background: linear-gradient(180deg, #071933 0%, #0b2547 100%); color: #fff; }
+    .sec-head { text-align: center; max-width: 780px; margin: 0 auto 38px; }
+    .sec-kicker { color: var(--blue); font-weight: 800; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.9px; margin-bottom: 8px; }
+    .bg-dark .sec-kicker { color: var(--cyan); }
+    .sec-head h2 { font-size: clamp(24px, 3.1vw, 32px); font-weight: 900; color: var(--navy); line-height: 1.18; margin-bottom: 10px; letter-spacing: -0.5px; text-wrap: balance; }
+    .sec-head h2 span { color: var(--blue); }
+    .bg-dark .sec-head h2 { color: #fff; }
+    .bg-dark .sec-head h2 span { color: var(--cyan); }
+    .sec-head p { color: var(--muted); font-size: 15.5px; text-wrap: balance; }
+    .bg-dark .sec-head p { color: #cbd5e1; }
+
+    /* Segments strip */
+    .segments { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+    .seg { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 16px 12px; text-align: center; font-weight: 700; font-size: 13.5px; color: var(--navy); box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03); }
+    .seg span { display: block; font-size: 24px; margin-bottom: 6px; }
+
+    /* Visual experience cards */
+    .exp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 26px; }
+    .exp-card { position: relative; border-radius: 14px; overflow: hidden; height: 220px; background: #0f172a; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12); }
+    .exp-card img { width: 100%; height: 100%; object-fit: cover; opacity: 0.82; transition: transform .35s ease; }
+    .exp-card:hover img { transform: scale(1.04); }
+    .exp-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(7, 25, 51, 0.92) 10%, rgba(7, 25, 51, 0.15) 70%); display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; color: #fff; }
+    .exp-overlay strong { font-size: 16px; margin-bottom: 3px; }
+    .exp-overlay span { font-size: 12.5px; color: #cbd5e1; }
+
+    /* Problem / Seasonality */
+    .sources-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 24px; }
+    .src-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 16px 12px; text-align: center; font-size: 13.5px; font-weight: 600; color: #e2e8f0; }
+    .src-card span { display: block; font-size: 22px; margin-bottom: 6px; }
+    .risk-row { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: center; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 26px; }
+    .risk-row h3 { font-size: clamp(20px, 2.2vw, 24px); font-weight: 800; margin-bottom: 10px; line-height: 1.22; text-wrap: balance; }
+    .risk-row h3 span { color: var(--cyan); }
+    .risk-row p { font-size: 14.5px; color: #cbd5e1; }
+    .meter-box { background: rgba(7, 25, 51, 0.7); border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 12px; padding: 18px; }
+    .meter-top { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 10px; color: #bae6fd; }
+    .meter-bars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 10px; }
+    .m-bar { height: 7px; border-radius: 99px; background: rgba(255,255,255,0.15); }
+    .m-bar.on { background: linear-gradient(90deg, #38bdf8, #00b4d8); }
+    .meter-box small { font-size: 12.5px; color: #94a3b8; display: block; }
+
+    /* Journey 5 steps */
+    .journey { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 20px; }
+    .j-step { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 18px 14px; text-align: center; }
+    .j-num { font-size: 11px; font-weight: 800; color: var(--blue); text-transform: uppercase; letter-spacing: 0.7px; margin-bottom: 4px; }
+    .j-step strong { display: block; font-size: 15px; color: var(--navy); margin-bottom: 4px; }
+    .j-step span { font-size: 12.5px; color: var(--muted); }
+    .j-call { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 16px 22px; text-align: center; font-size: 15px; color: var(--navy); font-weight: 600; }
+
+    /* Market stats */
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+    .stat-card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 24px; text-align: center; }
+    .stat-card .big { font-size: 32px; font-weight: 900; color: var(--blue); margin-bottom: 4px; }
+    .stat-card strong { display: block; font-size: 15px; color: var(--navy); margin-bottom: 4px; }
+    .stat-card span { font-size: 13px; color: var(--muted); }
+    .not-trans { margin-top: 22px; background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--blue); border-radius: 12px; padding: 18px 22px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+    .pill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill-tag { background: #eff6ff; color: var(--navy); font-size: 12px; font-weight: 700; padding: 5px 11px; border-radius: 99px; border: 1px solid #bfdbfe; }
+
+    /* Method steps */
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .step { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 20px 16px; display: flex; flex-direction: column; justify-content: space-between; }
+    .step-num { display: inline-block; background: #eff6ff; color: var(--blue); font-weight: 800; font-size: 12px; padding: 3px 9px; border-radius: 99px; margin-bottom: 10px; width: fit-content; }
+    .step h3 { font-size: 15.5px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .step p { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .step-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .step-tags span { font-size: 11px; background: #f1f5f9; color: #334155; padding: 2px 7px; border-radius: 6px; font-weight: 600; }
+
+    /* Equation band */
+    .eq-box { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; border-radius: 18px; padding: 34px; display: grid; grid-template-columns: 1fr auto 1fr; gap: 22px; align-items: center; }
+    .eq-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 22px; }
+    .eq-card h4 { font-size: 17px; color: var(--cyan); margin-bottom: 6px; }
+    .eq-card p { font-size: 13.5px; color: #e2e8f0; }
+    .eq-plus { font-size: 32px; font-weight: 900; color: var(--amber); text-align: center; }
+
+    /* Modalities */
+    .mods { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .mod-card { border-radius: 16px; padding: 30px; border: 1px solid var(--border); background: #fff; display: flex; flex-direction: column; justify-content: space-between; }
+    .mod-card.featured { background: linear-gradient(145deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; border: 2px solid var(--cyan); box-shadow: 0 18px 40px rgba(7, 25, 51, 0.2); }
+    .mod-tag { display: inline-block; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px; padding: 4px 10px; border-radius: 99px; margin-bottom: 12px; background: #eff6ff; color: var(--blue); width: fit-content; }
+    .mod-card.featured .mod-tag { background: rgba(251, 191, 36, 0.2); color: #fde68a; border: 1px solid var(--amber); }
+    .mod-card h3 { font-size: 24px; font-weight: 800; margin-bottom: 8px; }
+    .mod-card p.desc { font-size: 14.5px; margin-bottom: 18px; color: var(--muted); }
+    .mod-card.featured p.desc { color: #cbd5e1; }
+    .mod-list { list-style: none; margin-bottom: 24px; }
+    .mod-list li { font-size: 14px; margin-bottom: 9px; display: flex; gap: 8px; }
+
+    /* Comparison / Fit */
+    .vs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .vs-box { border-radius: 14px; padding: 26px; border: 1px solid var(--border); background: #fff; }
+    .vs-box.good { border-color: #38bdf8; background: #f0f9ff; }
+    .vs-box.bad { border-color: #fecaca; background: #fef2f2; }
+    .vs-box h3 { font-size: 18px; font-weight: 800; margin-bottom: 12px; color: var(--navy); }
+    .vs-box ul { list-style: none; font-size: 14px; color: #334155; }
+    .vs-box li { margin-bottom: 8px; }
+
+    /* Connections strip with flags */
+    .cities { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; }
+    .city-pill { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--border); padding: 9px 15px; border-radius: 99px; font-size: 13px; font-weight: 700; color: var(--navy); box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+    .city-pill img { width: 20px; height: 14px; object-fit: cover; border-radius: 2px; border: 1px solid #e2e8f0; }
+
+    /* FAQ */
+    .faq-list { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+    details { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+    summary { font-weight: 700; font-size: 15px; color: var(--navy); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    summary::after { content: '+'; font-size: 18px; color: var(--blue); }
+    details[open] summary::after { content: '−'; }
+    details p { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+    /* Footer */
+    footer { background: var(--navy); color: #94a3b8; padding: 36px 0; font-size: 13.5px; }
+    .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    .foot-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; }
+    .foot-brand img { width: 28px; height: 28px; object-fit: contain; }
+
+    @media (max-width: 920px) {
+      .hero-grid, .mods, .vs-grid, .exp-grid, .eq-box, .risk-row, .stats-grid { grid-template-columns: 1fr; }
+      .segments { grid-template-columns: repeat(3, 1fr); }
+      .steps, .sources-grid, .journey { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 31px; }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 520px) {
+      .segments { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
 </head>
+<body>
 
-<body class="antialiased selection:bg-tealBrand selection:text-white">
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <img src="logo-turismomkt.png" alt="TMKT" />
+        <div>Turismo <span>MKT</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="#sazonalidade">Sazonalidade</a>
+        <a href="#como-funciona">Método</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="#para-quem">Para Quem É</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a href="#diagnostico" class="btn btn-primary btn-sm">Solicitar Diagnóstico</a>
+    </div>
+  </nav>
 
-    <!-- NAVBAR -->
-    <header class="sticky top-0 z-50 bg-sand/90 backdrop-blur-md border-b border-ink/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
-            <a href="#" class="flex items-center gap-2.5 group">
-                <img src="logo-turismomkt.png" alt="Turismo MKT" class="w-11 h-11 object-contain drop-shadow-sm group-hover:scale-105 transition-transform" />
-                <div>
-                    <span class="font-heading font-extrabold text-lg tracking-tight text-ink block leading-none">Turismo MKT</span>
-                    <span class="text-[11px] font-medium text-tealBrand tracking-wide uppercase" data-i18n="nav_sub">Ecosistema Integral 360°</span>
-                </div>
-            </a>
-
-            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-inkSoft">
-                <a href="#segmentos" class="hover:text-ink transition-colors" data-i18n="nav_niches">Segmentos</a>
-                <a href="#ecosistema" class="hover:text-ink transition-colors" data-i18n="nav_method">Cómo Funciona</a>
-                <a href="#soluciones" class="hover:text-ink transition-colors" data-i18n="nav_plans">Soluciones</a>
-                <a href="#modulos" class="hover:text-ink transition-colors" data-i18n="nav_addons">Módulos</a>
-                <a href="#faq" class="hover:text-ink transition-colors" data-i18n="nav_faq">Preguntas</a>
-            </nav>
-
-            <div class="flex items-center gap-3">
-                <div class="inline-flex items-center bg-sandDark rounded-lg p-1 border border-ink/10 text-xs font-semibold">
-                    <button onclick="setLang('es')" id="btn-es" class="px-2.5 py-1 rounded-md transition-colors lang-active">ES</button>
-                    <button onclick="setLang('pt')" id="btn-pt" class="px-2.5 py-1 rounded-md transition-colors text-inkSoft hover:text-ink">PT</button>
-                    <button onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 rounded-md transition-colors text-inkSoft hover:text-ink">EN</button>
-                </div>
-
-                <a href="https://wa.me/5491158432412?text=Hola%20Turismo%20MKT%2C%20quiero%20agendar%20una%20Consultor%C3%ADa%20Estrat%C3%A9gica%20en%20vivo."
-                    target="_blank" rel="noopener"
-                    class="hidden sm:inline-flex items-center gap-2 bg-ink hover:bg-tealBrand text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition-colors shadow-sm"
-                    data-i18n="nav_cta">
-                    Agendar Reunión
-                </a>
-            </div>
+  <header id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">100% Turismo • Náutica, Passeios &amp; Receptivos</div>
+        <h1>Atraia turistas hispânicos e nacionais <span>antes mesmo</span> de chegarem ao destino</h1>
+        <p class="lead">
+          A TMKT ajuda empresas de turismo que já operam a construir uma estrutura completa de captação (Meta Ads + Google Ads + Landing em Espanhol nativo), e nossa equipe ainda pode <strong>atender e fechar as vendas em espanhol</strong> por você.
+        </p>
+        <div class="hero-actions">
+          <a href="#diagnostico" class="btn btn-primary">Quero Aumentar Minha Demanda</a>
+          <a id="hero-wa-btn" href="https://wa.me/5491158432412?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20TMKT%20e%20quero%20saber%20mais%20sobre%20a%20capta%C3%A7%C3%A3o%20para%20turismo." target="_blank" rel="noopener" class="btn btn-outline">Falar no WhatsApp</a>
         </div>
-    </header>
-
-    <!-- HERO EDITORIAL -->
-    <section class="relative overflow-hidden bg-ink text-white">
-        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover opacity-35">
-            <source src="hero-bg.mp4" type="video/mp4" />
-        </video>
-        <div class="hero-overlay absolute inset-0"></div>
-
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wide text-teal-200">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 dot-live"></span>
-                        <span data-i18n="hero_badge">Agencias · Receptivos · Posadas & Hoteles · Excursiones</span>
-                    </div>
-
-                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]" data-i18n="hero_title">
-                        Convierte cada consulta realizada en <span class="font-editorial italic font-normal text-amber-300 sm:whitespace-nowrap">una reserva confirmada.</span>
-                    </h1>
-
-                    <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed" data-i18n="hero_desc">
-                        Centralizá toda tu operación en un ecosistema inteligente con atención 24/7. Gestioná múltiples consultas en paralelo y en todos los idiomas, realizá seguimiento automático y cerrá reservas de paquetes, hospedajes y excursiones con publicidad efectiva todo el año.
-                    </p>
-
-                    <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
-                        <a href="https://wa.me/5491158432412?text=Hola%20Turismo%20MKT%2C%20quiero%20agendar%20un%20Diagn%C3%B3stico%20Estrat%C3%A9gico%20para%20mi%20operaci%C3%B3n%20tur%C3%ADstica."
-                            target="_blank" rel="noopener"
-                            class="inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 text-ink font-bold px-6 py-3.5 rounded-xl transition-all shadow-lg shadow-emerald-950/30 text-sm sm:text-base">
-                            <span data-i18n="hero_cta1">Agendar Diagnóstico</span>
-                            <span>→</span>
-                        </a>
-                        <a href="#soluciones"
-                            class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-6 py-3.5 rounded-xl transition-all text-sm sm:text-base"
-                            data-i18n="hero_cta2">
-                            Ver Soluciones
-                        </a>
-                    </div>
-
-                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-xl">
-                        <div>
-                            <div class="text-xl sm:text-2xl font-heading font-extrabold text-white">24/7</div>
-                            <div class="text-xs text-slate-300" data-i18n="stat_1">Calificación sin demoras</div>
-                        </div>
-                        <div>
-                            <div class="text-xl sm:text-2xl font-heading font-extrabold text-white">Follow-Up</div>
-                            <div class="text-xs text-slate-300" data-i18n="stat_2">Recupero de cotizaciones</div>
-                        </div>
-                        <div>
-                            <div class="text-xl sm:text-2xl font-heading font-extrabold text-white">Meta CAPI</div>
-                            <div class="text-xs text-slate-300" data-i18n="stat_3">Optimización por señas reales</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Tarjeta derecha -->
-                <div class="lg:col-span-5">
-                    <div class="bg-white text-ink rounded-2xl p-6 shadow-2xl border border-white/20 space-y-4">
-                        <div class="flex items-center justify-between border-b border-slate-100 pb-3">
-                            <div>
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-tealBrand" data-i18n="card_tag">Arquitectura Turismo 360°</span>
-                                <h3 class="font-heading font-bold text-lg" data-i18n="card_title">Del anuncio al pasajero calificado</h3>
-                            </div>
-                            <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Live</span>
-                        </div>
-
-                        <div class="space-y-3 text-sm">
-                            <div class="flex items-start gap-3 p-3 rounded-xl bg-sand">
-                                <span class="w-7 h-7 rounded-lg bg-ink text-white flex items-center justify-center font-bold text-xs shrink-0">1</span>
-                                <div>
-                                    <p class="font-semibold text-ink" data-i18n="flow_s1_t">Creatividades & Pauta Segmentada</p>
-                                    <p class="text-xs text-inkSoft" data-i18n="flow_s1_d">Campañas validadas para atraer viajeros directos todo el año sin depender de una sola fuente.</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start gap-3 p-3 rounded-xl bg-sand">
-                                <span class="w-7 h-7 rounded-lg bg-tealBrand text-white flex items-center justify-center font-bold text-xs shrink-0">2</span>
-                                <div>
-                                    <p class="font-semibold text-ink" data-i18n="flow_s2_t">Calificación IA + Agenda de Cierre</p>
-                                    <p class="text-xs text-inkSoft" data-i18n="flow_s2_d">Responde al instante en todos los idiomas por texto y voz, filtra fechas/pasajeros y agenda el cierre.</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start gap-3 p-3 rounded-xl bg-emerald-50 border border-emerald-200">
-                                <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold text-xs shrink-0">3</span>
-                                <div>
-                                    <p class="font-semibold text-emerald-950" data-i18n="flow_s3_t">Seguimiento, cierre y medición real</p>
-                                    <p class="text-xs text-emerald-800" data-i18n="flow_s3_d">CRM Kanban, recordatorios automáticos y señales de venta real para escalar todo el año.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="flags">
+          <span>Mercados atendidos:</span>
+          <span class="flag-pill"><img src="https://flagcdn.com/w40/ar.png" alt="AR" />Argentina</span>
+          <span class="flag-pill"><img src="https://flagcdn.com/w40/cl.png" alt="CL" />Chile</span>
+          <span class="flag-pill"><img src="https://flagcdn.com/w40/uy.png" alt="UY" />Uruguai</span>
+          <span class="flag-pill"><img src="https://flagcdn.com/w40/py.png" alt="PY" />Paraguai</span>
+          <span class="flag-pill"><img src="https://flagcdn.com/w40/co.png" alt="CO" />Colômbia</span>
+          <span class="flag-pill"><img src="https://flagcdn.com/w40/pe.png" alt="PE" />Peru</span>
+          <span class="flag-pill"><img src="https://flagcdn.com/w40/es.png" alt="ES" />Espanha</span>
+          <span class="flag-pill br"><img src="https://flagcdn.com/w40/br.png" alt="BR" />Brasil</span>
         </div>
-    </section>
+      </div>
 
+      <div id="diagnostico" class="form-card">
+        <h3>Diagnóstico Comercial Gratuito</h3>
+        <p class="sub">Preencha em 30 segundos. Nossa equipe analisa sua operação e liga para agendar uma conversa de alinhamento.</p>
 
-    <!-- BARRA OMNICANALIDAD -->
-    <section class="bg-white border-b border-ink/10 py-6">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
-            <span class="text-xs font-bold uppercase tracking-widest text-tealBrand text-center md:text-left" data-i18n="omni_label">Todos tus canales en una sola central</span>
-            <div class="flex flex-wrap items-center justify-center gap-2.5 text-xs sm:text-sm font-semibold text-ink">
-                <span class="px-3.5 py-1.5 rounded-full bg-sand border border-ink/10">💬 WhatsApp</span>
-                <span class="px-3.5 py-1.5 rounded-full bg-sand border border-ink/10">📸 Instagram DM</span>
-                <span class="px-3.5 py-1.5 rounded-full bg-sand border border-ink/10">📘 Facebook Messenger</span>
-                <span class="px-3.5 py-1.5 rounded-full bg-sand border border-ink/10">🎵 TikTok</span>
-                <span class="px-3.5 py-1.5 rounded-full bg-sand border border-ink/10">✉️ Email</span>
-                <span class="px-3.5 py-1.5 rounded-full bg-sand border border-ink/10">🌐 Chat Web</span>
-                <span class="px-3.5 py-1.5 rounded-full bg-sand border border-ink/10">📞 Llamadas Voz IA</span>
-            </div>
+        <form id="leadForm">
+          <div class="field">
+            <label for="nome">Seu nome *</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex: Carlos Silva" required />
+          </div>
+          <div class="field">
+            <label for="whatsapp">WhatsApp (com DDD) *</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ex: (71) 99999-9999" required />
+          </div>
+          <div class="field">
+            <label for="empresa">Nome da empresa *</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Ex: Bahia Náutica Passeios" required />
+          </div>
+          <div class="field">
+            <label for="segmento">Segmento *</label>
+            <select id="segmento" name="segmento" required>
+              <option value="">Selecione...</option>
+              <option value="Lancha / Náutica">Lancha / Barco / Catamarã</option>
+              <option value="Mergulho">Mergulho</option>
+              <option value="Buggy / 4x4 / Passeios">Buggy / 4x4 / Passeios Terrestres</option>
+              <option value="Voos / Parapente">Voos Panorâmicos / Parapente</option>
+              <option value="Receptivo / Transfers">Receptivo / Transfers</option>
+              <option value="Outro Turismo">Outro segmento de Turismo</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="faturamento">Hoje, em média, quanto sua empresa fatura por mês? *</label>
+            <select id="faturamento" name="faturamento" required>
+              <option value="">Selecione...</option>
+              <option value="Abaixo de R$ 10 mil">Abaixo de R$ 10 mil</option>
+              <option value="R$ 10 mil a R$ 30 mil">R$ 10 mil a R$ 30 mil</option>
+              <option value="R$ 30 mil a R$ 50 mil">R$ 30 mil a R$ 50 mil</option>
+              <option value="R$ 50 mil a R$ 100 mil">R$ 50 mil a R$ 100 mil</option>
+              <option value="R$ 100 mil a R$ 200 mil">R$ 100 mil a R$ 200 mil</option>
+              <option value="R$ 200 mil a R$ 500 mil">R$ 200 mil a R$ 500 mil</option>
+              <option value="Acima de R$ 500 mil">Acima de R$ 500 mil</option>
+            </select>
+          </div>
+          <button type="submit" id="submitBtn" class="btn btn-primary form-submit">Quero Atrair Turistas Qualificados</button>
+          <p class="form-note">Seus dados ficam protegidos. Sem spam.</p>
+        </form>
+
+        <div id="successBox" class="success-box">
+          <h4>Recebemos seus dados!</h4>
+          <p style="font-size:13.5px; margin-bottom:12px;">Nossa equipe já recebeu seu pedido no painel comercial e vai entrar em contato em breve.</p>
+          <a id="afterSubmitWa" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Se preferir, chame agora no WhatsApp</a>
         </div>
-    </section>
+      </div>
+    </div>
+  </header>
 
-    <!-- POR QUÉ TURISMO MKT -->
-    <section class="py-16 bg-sandDark/60 border-b border-ink/5">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-white rounded-2xl p-6 border border-ink/10 card-hover">
-                    <div class="w-10 h-10 rounded-xl bg-tealLight text-tealBrand flex items-center justify-center font-bold text-lg mb-4">🎯</div>
-                    <h3 class="font-heading font-bold text-lg mb-2" data-i18n="why_1_t">Basta de curiosos pidiendo "info y precio"</h3>
-                    <p class="text-sm text-inkSoft leading-relaxed" data-i18n="why_1_d">Si pautás a "Mensajes" sin Meta CAPI, el algoritmo te trae gente que no viaja. Al devolverle cada seña real cerrada, Meta busca compradores con capacidad de pago.</p>
-                </div>
-                <div class="bg-white rounded-2xl p-6 border border-ink/10 card-hover">
-                    <div class="w-10 h-10 rounded-xl bg-amber-100 text-amberBrand flex items-center justify-center font-bold text-lg mb-4">🔁</div>
-                    <h3 class="font-heading font-bold text-lg mb-2" data-i18n="why_2_t">Recuperá cotizaciones sin respuesta</h3>
-                    <p class="text-sm text-inkSoft leading-relaxed" data-i18n="why_2_d">Un viaje se decide en 3 a 10 días en familia. Nuestro CRM Kanban y Follow-Up automático reactivan cada presupuesto enviado para que no se enfríe.</p>
-                </div>
-                <div class="bg-white rounded-2xl p-6 border border-ink/10 card-hover">
-                    <div class="w-10 h-10 rounded-xl bg-slate-100 text-ink flex items-center justify-center font-bold text-lg mb-4">📅</div>
-                    <h3 class="font-heading font-bold text-lg mb-2" data-i18n="why_3_t">Atención instantánea 24/7 y cierre ordenado</h3>
-                    <p class="text-sm text-inkSoft leading-relaxed" data-i18n="why_3_d">La IA atiende noches y fines de semana, recopila fechas, pasajeros y presupuesto, y agenda la videollamada o llamada de cierre lista para vender.</p>
-                </div>
-            </div>
+  <section class="bg-soft" style="padding: 44px 0;">
+    <div class="container">
+      <div class="segments">
+        <div class="seg"><span>🚤</span>Lanchas</div>
+        <div class="seg"><span>⛵</span>Veleiros</div>
+        <div class="seg"><span>🤿</span>Mergulho</div>
+        <div class="seg"><span>🚙</span>Buggy &amp; 4x4</div>
+        <div class="seg"><span>🪂</span>Aventura</div>
+        <div class="seg"><span>🗺️</span>Receptivos</div>
+      </div>
+
+      <div class="exp-grid">
+        <div class="exp-card">
+          <img src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=900&q=80" alt="Passeios de Lancha e Náutica" />
+          <div class="exp-overlay">
+            <strong>Náutica &amp; Lanchas Privadas</strong>
+            <span>Captação de grupos e famílias hispânicas de alto ticket</span>
+          </div>
         </div>
-    </section>
-
-    <!-- SEGMENTOS INTERACTIVOS DE AGENCIAS -->
-    <section id="segmentos" class="py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl mb-10">
-                <span class="text-xs font-bold uppercase tracking-widest text-tealBrand" data-i18n="niche_eyebrow">100% Especializados en Turismo</span>
-                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold tracking-tight mt-2" data-i18n="niche_title">Un mismo sistema para los 4 pilares del negocio turístico</h2>
-                <p class="text-inkSoft mt-3" data-i18n="niche_sub">Elige tu rubro para ver cómo generamos demanda propia predecible, atención 24/7 y reservas directas:</p>
-            </div>
-
-            <div class="flex flex-wrap gap-2.5 mb-8">
-                <button onclick="selectNiche('emisiva')" id="tab-emisiva" class="px-4 py-2.5 rounded-xl border border-ink/15 text-sm font-semibold transition-all tab-active" data-i18n="tab_emisiva">✈️ Agencias & Productores</button>
-                <button onclick="selectNiche('independiente')" id="tab-independiente" class="px-4 py-2.5 rounded-xl border border-ink/15 bg-white text-ink text-sm font-semibold transition-all hover:border-ink/40" data-i18n="tab_independiente">🧭 Receptivos & Touroperadores</button>
-                <button onclick="selectNiche('grupales')" id="tab-grupales" class="px-4 py-2.5 rounded-xl border border-ink/15 bg-white text-ink text-sm font-semibold transition-all hover:border-ink/40" data-i18n="tab_grupales">🏨 Posadas & Hoteles</button>
-                <button onclick="selectNiche('multivendedor')" id="tab-multivendedor" class="px-4 py-2.5 rounded-xl border border-ink/15 bg-white text-ink text-sm font-semibold transition-all hover:border-ink/40" data-i18n="tab_multivendedor">🚤 Excursiones & Paseos</button>
-            </div>
-
-            <div class="bg-white rounded-3xl border border-ink/10 p-6 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-center">
-                <div class="lg:col-span-7 space-y-4">
-                    <span id="niche-badge" class="inline-block px-3 py-1 rounded-full bg-tealLight text-tealBrand text-xs font-bold">Agencias de Viajes Emisivas</span>
-                    <h3 id="niche-heading" class="font-heading text-2xl sm:text-3xl font-extrabold text-ink"></h3>
-                    <p id="niche-body" class="text-inkSoft leading-relaxed"></p>
-                    <ul id="niche-bullets" class="space-y-2.5 pt-2 text-sm text-ink"></ul>
-                    <div class="pt-4">
-                        <a id="niche-cta" href="https://wa.me/5491158432412" target="_blank" rel="noopener"
-                            class="inline-flex items-center gap-2 bg-ink hover:bg-tealBrand text-white font-semibold px-5 py-3 rounded-xl transition-colors text-sm">
-                            <span id="niche-cta-text">Quiero ver cómo aplica a mi agencia</span> →
-                        </a>
-                    </div>
-                </div>
-                <div class="lg:col-span-5 bg-ink text-white rounded-2xl p-6 space-y-4">
-                    <div class="text-xs font-semibold uppercase tracking-wider text-emerald-300" data-i18n="niche_sim_label">Ejemplo de flujo comercial</div>
-                    <div class="bg-white/10 rounded-xl p-3.5 text-sm">
-                        <span class="text-[11px] text-slate-300 block mb-1" data-i18n="sim_client">Pasajero (Meta Ads):</span>
-                        <p id="niche-chat-in" class="text-white font-medium"></p>
-                    </div>
-                    <div class="bg-tealBrand/40 border border-teal-400/30 rounded-xl p-3.5 text-sm">
-                        <span class="text-[11px] text-teal-200 block mb-1" data-i18n="sim_ai">Asistente IA 24/7 (ES / PT / EN):</span>
-                        <p id="niche-chat-out" class="text-slate-100"></p>
-                    </div>
-                    <div class="bg-emerald-500/20 border border-emerald-400/30 rounded-xl p-3 text-xs text-emerald-200 flex items-center justify-between">
-                        <span id="niche-capi-event">✅ Meta CAPI: Purchase enviado</span>
-                        <span class="font-bold text-white" id="niche-capi-val">Valor real</span>
-                    </div>
-                </div>
-            </div>
+        <div class="exp-card">
+          <img src="https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=900&q=80" alt="Mergulho e Experiências no Mar" />
+          <div class="exp-overlay">
+            <strong>Mergulho &amp; Passeios de Escuna</strong>
+            <span>Demanda previsível de segunda a quinta e fora do pico</span>
+          </div>
         </div>
-    </section>
-
-    <!-- CÓMO FUNCIONA -->
-    <section id="ecosistema" class="py-20 bg-ink text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl mb-12">
-                <span class="text-xs font-bold uppercase tracking-widest text-emerald-400" data-i18n="eco_eyebrow">Método Probado</span>
-                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold tracking-tight mt-2" data-i18n="eco_title">De principio a fin: captación, calificación y cierre predecible</h2>
-            </div>
-
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
-                    <span class="text-xs font-bold text-amber-300">01</span>
-                    <h3 class="font-heading font-bold text-lg mt-2 mb-2" data-i18n="step_1_t">Pauta & Creatividades de Destinos</h3>
-                    <p class="text-sm text-slate-300" data-i18n="step_1_d">Creativos y anuncios dinámicos en Meta Ads para atraer viajeros interesados en paquetes y salidas reales.</p>
-                </div>
-                <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
-                    <span class="text-xs font-bold text-amber-300">02</span>
-                    <h3 class="font-heading font-bold text-lg mt-2 mb-2" data-i18n="step_2_t">Calificación IA Texto & Voz 24/7</h3>
-                    <p class="text-sm text-slate-300" data-i18n="step_2_d">Recopila destino, fechas, cantidad de viajeros y forma de pago al instante sin importar el horario.</p>
-                </div>
-                <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
-                    <span class="text-xs font-bold text-amber-300">03</span>
-                    <h3 class="font-heading font-bold text-lg mt-2 mb-2" data-i18n="step_3_t">Agenda de Cierre & Follow-Up</h3>
-                    <p class="text-sm text-slate-300" data-i18n="step_3_d">Ordena cada cotización en el Kanban, agenda llamadas de cierre con tus vendedores y reactiva pendientes.</p>
-                </div>
-                <div class="bg-white/5 border border-white/10 rounded-2xl p-6">
-                    <span class="text-xs font-bold text-emerald-400">04</span>
-                    <h3 class="font-heading font-bold text-lg mt-2 mb-2" data-i18n="step_4_t">Tracking Avanzado Meta CAPI</h3>
-                    <p class="text-sm text-slate-300" data-i18n="step_4_d">Cada seña o paquete confirmado envía su valor exacto a Meta Ads para bajar el costo por venta.</p>
-                </div>
-            </div>
+        <div class="exp-card">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80" alt="Receptivos, Buggy e Transfers" />
+          <div class="exp-overlay">
+            <strong>Receptivos, Buggy &amp; Transfers</strong>
+            <span>Comunicação nativa em espanhol antes do embarque</span>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- SOLUCIONES (SIN PRECIOS) -->
-    <section id="soluciones" class="py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-xs font-bold uppercase tracking-widest text-tealBrand" data-i18n="plans_eyebrow">Nuestras Soluciones</span>
-                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold tracking-tight mt-2" data-i18n="plans_title">Elige la solución ideal para tu estructura turística</h2>
-                <p class="text-inkSoft mt-3 text-sm sm:text-base" data-i18n="plans_sub">Desde productores independientes, posadas y operadoras de paseos hasta agencias y receptivos con equipo comercial.</p>
-            </div>
+  <!-- Dependência de demanda espontânea -->
+  <section id="sazonalidade" class="bg-dark">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Diagnóstico de Mercado</div>
+        <h2>O problema não é ter sazonalidade.<br /><span>É depender dela para vender.</span></h2>
+        <p>Talvez hoje boa parte da sua procura venha de canais que funcionam, mas que não deveriam sustentar sozinhos o crescimento da sua operação:</p>
+      </div>
 
-            <div class="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                <!-- Plan Inicial -->
-                <div class="bg-white rounded-3xl border border-ink/15 p-8 flex flex-col justify-between card-hover">
-                    <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-sandDark text-ink text-xs font-bold mb-4" data-i18n="p1_badge">INICIAL · TRÁFICO + META CAPI</span>
-                        <h3 class="font-heading text-2xl font-extrabold text-ink" data-i18n="p1_title">Plan Inicial: Meta CAPI + Campañas</h3>
-                        <p class="text-sm text-inkSoft mt-2 mb-6" data-i18n="p1_desc">Ideal para productores independientes, posadas boutique o prestadores de excursiones que quieren generar demanda directa predecible.</p>
+      <div class="sources-grid">
+        <div class="src-card"><span>🤝</span>Indicações</div>
+        <div class="src-card"><span>📱</span>Instagram orgânico</div>
+        <div class="src-card"><span>🌐</span>OTAs / Plataformas</div>
+        <div class="src-card"><span>🏨</span>Parceiros / Hotéis</div>
+        <div class="src-card"><span>🏖️</span>Movimento do destino</div>
+      </div>
 
-                        <ul class="space-y-3 text-sm text-ink mb-8">
-                            <li class="flex items-start gap-2.5"><span class="text-tealBrand font-bold">✓</span><span data-i18n="p1_f1">Conexión de tu WhatsApp actual al Puente Meta CAPI (sin cambiar número).</span></li>
-                            <li class="flex items-start gap-2.5"><span class="text-tealBrand font-bold">✓</span><span data-i18n="p1_f2">Envío automático de señas/ventas reales con monto exacto a Meta Ads.</span></li>
-                            <li class="flex items-start gap-2.5"><span class="text-tealBrand font-bold">✓</span><span data-i18n="p1_f3">Portal propio de auto-reconexión en 1 clic (QR o código de 8 letras).</span></li>
-                            <li class="flex items-start gap-2.5"><span class="text-tealBrand font-bold">✓</span><span data-i18n="p1_f4">Gestión integral de campañas en Meta Ads + creativos incluidos.</span></li>
-                        </ul>
-                    </div>
-
-                    <a href="https://wa.me/5491158432412?text=Hola%20Turismo%20MKT%2C%20tengo%20una%20agencia%20y%20me%20interesa%20el%20Plan%20Inicial."
-                        target="_blank" rel="noopener"
-                        class="w-full inline-flex items-center justify-center gap-2 bg-sandDark hover:bg-ink hover:text-white text-ink font-bold py-3.5 px-5 rounded-xl transition-colors text-sm"
-                        data-i18n="p1_cta">
-                        Solicitar Diagnóstico Plan Inicial →
-                    </a>
-                </div>
-
-                <!-- Ecosistema 360 -->
-                <div class="bg-ink text-white rounded-3xl border-2 border-tealBrand p-8 flex flex-col justify-between relative shadow-xl card-hover">
-                    <span class="absolute -top-3.5 right-8 bg-emerald-400 text-ink text-xs font-extrabold px-3.5 py-1 rounded-full uppercase tracking-wide" data-i18n="p2_popular">Más Completo</span>
-                    <div>
-                        <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-xs font-bold mb-4" data-i18n="p2_badge">LLAVE EN MANO · SIN PERMANENCIA</span>
-                        <h3 class="font-heading text-2xl font-extrabold" data-i18n="p2_title">Ecosistema Integral 360°</h3>
-                        <p class="text-sm text-slate-300 mt-2 mb-6" data-i18n="p2_desc">Para hoteles, posadas, receptivos y agencias que buscan captación, atención 24/7 y cierre de reservas directo a su cuenta sin cargas laborales.</p>
-
-                        <ul class="space-y-3 text-sm text-slate-100 mb-8">
-                            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span data-i18n="p2_f1">Meta Ads + CAPI real sobre tu propio Business Manager y píxel + creatividades.</span></li>
-                            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span data-i18n="p2_f2">Atención 24/7: asistentes inteligentes + equipo humano de soporte, seguimiento y cierre (ES/PT/EN).</span></li>
-                            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span data-i18n="p2_f3">WhatsApp adicional dedicado (no tocamos tu línea principal) + control anti-overbooking.</span></li>
-                            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span data-i18n="p2_f4">Panel aislado con acceso Dueño/Supervisor, cobro directo a tu cuenta y puesta en marcha en 72 hs hábiles.</span></li>
-                            <li class="flex items-start gap-2.5"><span class="text-emerald-400 font-bold">✓</span><span data-i18n="p2_f5">Sin contratos de permanencia obligatoria ni riesgos laborales; creación asistida en onboarding.</span></li>
-                        </ul>
-                    </div>
-
-                    <a href="https://wa.me/5491158432412?text=Hola%20Turismo%20MKT%2C%20quiero%20una%20Consultoria%20Estrategica%20del%20Ecosistema%20360%C2%B0%20para%20mi%20agencia."
-                        target="_blank" rel="noopener"
-                        class="w-full inline-flex items-center justify-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-ink font-extrabold py-3.5 px-5 rounded-xl transition-colors text-sm"
-                        data-i18n="p2_cta">
-                        Solicitar Consultoría 360° →
-                    </a>
-                </div>
-            </div>
+      <div class="risk-row">
+        <div>
+          <h3>O risco está em depender<br /><span>quase exclusivamente deles.</span></h3>
+          <p>Quando o movimento diminui ou chove na semana, a procura cai junto. E quando chega a alta temporada, sua empresa entra na disputa de preço pelo mesmo turista que todo mundo já está tentando alcançar.</p>
         </div>
-    </section>
-
-    <!-- MÓDULOS ADICIONALES -->
-    <section id="modulos" class="py-16 bg-sandDark/70 border-y border-ink/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl mb-10">
-                <span class="text-xs font-bold uppercase tracking-widest text-tealBrand" data-i18n="mod_eyebrow">Módulos Adicionales</span>
-                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold mt-2" data-i18n="mod_title">Agrega herramientas según el crecimiento de tu operación</h2>
-            </div>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <div class="bg-white rounded-2xl p-5 border border-ink/10">
-                    <h4 class="font-heading font-bold text-base mb-1.5" data-i18n="m1_t">Google Ads Alta Intención</h4>
-                    <p class="text-xs text-inkSoft leading-relaxed" data-i18n="m1_d">Captura viajeros buscando paquetes, vuelos o salidas específicas hoy en Google y derivá todo a tu central.</p>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-ink/10">
-                    <h4 class="font-heading font-bold text-base mb-1.5" data-i18n="m2_t">Motor Reseñas Google Maps</h4>
-                    <p class="text-xs text-inkSoft leading-relaxed" data-i18n="m2_d">Encuesta automática al regreso del viaje: pasajeros felices suman estrellas en Google Maps; reclamos se resuelven en privado.</p>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-ink/10">
-                    <h4 class="font-heading font-bold text-base mb-1.5" data-i18n="m3_t">Creatividades & Reels de Destinos</h4>
-                    <p class="text-xs text-inkSoft leading-relaxed" data-i18n="m3_d">Anuncios dinámicos y videos cortos validados en destinos clave para reemplazar flyers estáticos que no convierten.</p>
-                </div>
-                <div class="bg-white rounded-2xl p-5 border border-ink/10">
-                    <h4 class="font-heading font-bold text-base mb-1.5" data-i18n="m4_t">Contact Center & Telefonía SIP</h4>
-                    <p class="text-xs text-inkSoft leading-relaxed" data-i18n="m4_d">Central multi-agente con grabación de llamadas y trazabilidad completa para operadores grandes.</p>
-                </div>
-            </div>
+        <div class="meter-box">
+          <div class="meter-top">
+            <span>Dependência da demanda espontânea</span>
+            <span style="color:#fbbf24;">Alta</span>
+          </div>
+          <div class="meter-bars">
+            <div class="m-bar on"></div>
+            <div class="m-bar on"></div>
+            <div class="m-bar on"></div>
+            <div class="m-bar on"></div>
+            <div class="m-bar"></div>
+          </div>
+          <small>Quanto mais sua venda depende do fluxo natural da praia ou do píer, maior a oscilação entre meses fortes e meses fracos.</small>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- FAQ -->
-    <section id="faq" class="py-20">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="font-heading text-3xl font-extrabold text-center mb-10" data-i18n="faq_title">Preguntas Frecuentes</h2>
-            <div class="space-y-3" id="faq-list">
-                <div class="bg-white rounded-2xl border border-ink/10 overflow-hidden">
-                    <button onclick="toggleFaq(0)" class="w-full text-left px-6 py-4 font-heading font-bold text-base flex items-center justify-between gap-4">
-                        <span data-i18n="faq_q1">¿Sirve tanto para agencias como para hoteles, receptivos y excursiones?</span>
-                        <span class="text-tealBrand text-xl shrink-0">+</span>
-                    </button>
-                    <div id="faq-a-0" class="hidden px-6 pb-5 text-sm text-inkSoft leading-relaxed" data-i18n="faq_a1">
-                        Unificamos WhatsApp, Instagram, Messenger, formulario web y llamadas en una sola bandeja multi-vendedor. Cada consulta se califica, se etiqueta por destino y se asigna en tu CRM Kanban sin mezclar teléfonos personales.
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl border border-ink/10 overflow-hidden">
-                    <button onclick="toggleFaq(1)" class="w-full text-left px-6 py-4 font-heading font-bold text-base flex items-center justify-between gap-4">
-                        <span data-i18n="faq_q2">¿La IA reemplaza a mis vendedores o los ayuda a vender más?</span>
-                        <span class="text-tealBrand text-xl shrink-0">+</span>
-                    </button>
-                    <div id="faq-a-1" class="hidden px-6 pb-5 text-sm text-inkSoft leading-relaxed" data-i18n="faq_a2">
-                        Los potencia. La IA atiende en segundos (noches, feriados y picos de pauta), filtra curiosos, recopila destino, fechas, pasajeros y presupuesto, y agenda la videollamada o pasa la ficha lista para que tu vendedor cierre la venta.
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl border border-ink/10 overflow-hidden">
-                    <button onclick="toggleFaq(2)" class="w-full text-left px-6 py-4 font-heading font-bold text-base flex items-center justify-between gap-4">
-                        <span data-i18n="faq_q3">¿Cómo logran que Meta Ads deje de traer curiosos y traiga compradores?</span>
-                        <span class="text-tealBrand text-xl shrink-0">+</span>
-                    </button>
-                    <div id="faq-a-2" class="hidden px-6 pb-5 text-sm text-inkSoft leading-relaxed" data-i18n="faq_a3">
-                        Conectamos tu WhatsApp con Meta Conversions API (CAPI). Cada vez que confirmás una seña o venta, el sistema detecta el monto exacto del paquete y entrena al algoritmo de Meta para buscar perfiles con capacidad real de viaje.
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl border border-ink/10 overflow-hidden">
-                    <button onclick="toggleFaq(3)" class="w-full text-left px-6 py-4 font-heading font-bold text-base flex items-center justify-between gap-4">
-                        <span data-i18n="faq_q4">¿Tengo que cambiar mi número actual de WhatsApp?</span>
-                        <span class="text-tealBrand text-xl shrink-0">+</span>
-                    </button>
-                    <div id="faq-a-3" class="hidden px-6 pb-5 text-sm text-inkSoft leading-relaxed" data-i18n="faq_a4">
-                        No. Vinculamos tu línea actual de WhatsApp Business en 1 minuto por QR o código de 8 letras, conservando tu número, chats y contactos de clientes.
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl border border-ink/10 overflow-hidden">
-                    <button onclick="toggleFaq(4)" class="w-full text-left px-6 py-4 font-heading font-bold text-base flex items-center justify-between gap-4">
-                        <span data-i18n="faq_q5">¿Por qué no publican precios fijos en la web?</span>
-                        <span class="text-tealBrand text-xl shrink-0">+</span>
-                    </button>
-                    <div id="faq-a-4" class="hidden px-6 pb-5 text-sm text-inkSoft leading-relaxed" data-i18n="faq_a5">
-                        No es lo mismo un asesor independiente que recién empieza a pautar que una agencia con 8 vendedores. En una demo de 15 minutos evaluamos tu volumen actual y te proponemos el plan exacto a medida.
-                    </div>
-                </div>
-                <div class="bg-white rounded-2xl border border-ink/10 overflow-hidden">
-                    <button onclick="toggleFaq(5)" class="w-full text-left px-6 py-4 font-heading font-bold text-base flex items-center justify-between gap-4">
-                        <span data-i18n="faq_q6">¿Qué pasa si no tengo Business Manager, correo corporativo o cuentas de IA?</span>
-                        <span class="text-tealBrand text-xl shrink-0">+</span>
-                    </button>
-                    <div id="faq-a-5" class="hidden px-6 pb-5 text-sm text-inkSoft leading-relaxed" data-i18n="faq_a6">
-                        No te preocupes: nosotros creamos todo junto contigo durante el onboarding (puesta en marcha en 72 horas hábiles). Además, nosotros operamos toda la captación, el seguimiento y el cierre por ti sin que tengas que contratar personal ni aprender herramientas técnicas.
-                    </div>
-                </div>
-            </div>
+  <!-- Jornada de decisão + Mercado Internacional -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Mudança de Perspectiva</div>
+        <h2>O turista começa a decidir<br /><span>antes de chegar ao destino</span></h2>
+        <p>Ele pesquisa no Google, descobre experiências no Instagram, compara avaliações e já escolhe onde vai gastar antes mesmo de embarcar.</p>
+      </div>
+
+      <div class="journey">
+        <div class="j-step"><div class="j-num">01</div><strong>Pesquisa</strong><span>Procura no Google ainda em casa</span></div>
+        <div class="j-step"><div class="j-num">02</div><strong>Descobre</strong><span>Vê vídeos e anúncios no Instagram</span></div>
+        <div class="j-step"><div class="j-num">03</div><strong>Compara</strong><span>Analisa estrutura e atendimento</span></div>
+        <div class="j-step"><div class="j-num">04</div><strong>Decide</strong><span>Tira dúvidas no WhatsApp em espanhol</span></div>
+        <div class="j-step"><div class="j-num">05</div><strong>Viaja</strong><span>Já chega com o passeio reservado</span></div>
+      </div>
+
+      <div class="j-call">É exatamente durante essa decisão, <strong>e não só quando ele já chegou à praia</strong>, que fazemos sua empresa aparecer.</div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="big">+4,3 Milhões</div>
+          <strong>Fluxo Forte no 1º Quadrimestre</strong>
+          <span>Milhões de turistas internacionais entrando no Brasil, com forte presença sul-americana.</span>
         </div>
-    </section>
-
-    <!-- CTA FINAL -->
-    <section class="py-16 bg-ink text-white">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-            <h2 class="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold lg:whitespace-nowrap" data-i18n="cta_title">¿Quieres escalar tus reservas directas todo el año?</h2>
-            <p class="text-slate-300 max-w-2xl mx-auto" data-i18n="cta_sub">Agenda una reunión estratégica 1 a 1, revisamos tu ecosistema actual de consultas y te llevas un diagnóstico concreto para escalar tus reservas todo el año.</p>
-            <a href="https://wa.me/5491158432412?text=Hola%20Turismo%20MKT%2C%20quiero%20agendar%20mi%20Consultor%C3%ADa%20Estrat%C3%A9gica%20y%20Diagn%C3%B3stico."
-                target="_blank" rel="noopener"
-                class="inline-flex items-center gap-2.5 bg-emerald-400 hover:bg-emerald-300 text-ink font-extrabold px-8 py-4 rounded-xl transition-all text-base shadow-lg">
-                <span data-i18n="cta_btn">Hablar por WhatsApp</span> →
-            </a>
+        <div class="stat-card">
+          <div class="big">80%+ Hispano</div>
+          <strong>Público que Fala Espanhol</strong>
+          <span>Argentinos, chilenos, uruguaios, paraguaios, colombianos e peruanos lideram o turismo regional no Brasil.</span>
         </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="bg-sandDark border-t border-ink/10 py-8 text-sm text-inkSoft">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="font-semibold text-ink">Turismo MKT · <span class="font-normal text-inkSoft" data-i18n="footer_desc">Ecosistema de Captación, Atención IA 24/7 y Reservas Confirmadas 360° para Turismo</span></div>
-            <div class="flex items-center gap-5">
-                <a href="privacy-policy.html" class="hover:text-ink transition-colors" data-i18n="footer_priv">Privacidad</a>
-                <a href="terms.html" class="hover:text-ink transition-colors" data-i18n="footer_terms">Términos</a>
-            </div>
+        <div class="stat-card">
+          <div class="big">Venda Direta</div>
+          <strong>Atendimento no Mesmo Idioma</strong>
+          <span>A maioria dos operadores não atende bem em espanhol. Quem responde rápido no idioma fecha a venda.</span>
         </div>
-    </footer>
+      </div>
 
-    <!-- WIDGET ASTRACHAT EN VIVO -->
-    <script>
-      window.chatwootSettings = {
-        position: 'right',
-        type: 'standard',
-        launcherTitle: 'Consultoría'
-      };
-      (function(d,t) {
-        var BASE_URL="https://app.turismomkt.com";
-        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
-        g.src=BASE_URL+"/packs/js/sdk.js";
-        g.async = true;
-        s.parentNode.insertBefore(g,s);
-        g.onload=function(){
-          window.chatwootSDK.run({
-            websiteToken: 'iboimZbGb9pQwVsHbWNeT7U2',
-            baseUrl: BASE_URL
-          })
-        }
-      })(document,"script");
-    </script>
+      <div class="not-trans">
+        <div>
+          <strong style="color:var(--navy); font-size:15px;">Captação internacional não é traduzir anúncio no tradutor.</strong>
+          <p style="font-size:13.5px; color:var(--muted);">Cada mercado pesquisa e decide de um jeito. Criamos comunicação nativa em espanhol e português sem erros que tiram credibilidade.</p>
+        </div>
+        <div class="pill-tags">
+          <span class="pill-tag">Idioma Nativo</span>
+          <span class="pill-tag">Comunicação</span>
+          <span class="pill-tag">Criativos</span>
+          <span class="pill-tag">Estratégia</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script>
-        const i18n = {
-            es: {
-                nav_sub: "Ecosistema Turismo 360°",
-                omni_label: "Todos tus canales en una sola central",
-                nav_niches: "Segmentos",
-                nav_method: "Cómo Funciona",
-                nav_plans: "Soluciones",
-                nav_addons: "Módulos",
-                nav_faq: "Preguntas",
-                nav_cta: "Agendar Reunión",
-                hero_badge: "Agencias · Receptivos · Posadas & Hoteles · Excursiones",
-                hero_title: 'Convierte cada consulta realizada en <span class="font-editorial italic font-normal text-amber-300 sm:whitespace-nowrap">una reserva confirmada.</span>',
-                hero_desc: "Centralizá toda tu operación en un ecosistema inteligente con atención 24/7. Gestioná múltiples consultas en paralelo y en todos los idiomas, realizá seguimiento automático y cerrá reservas de paquetes, hospedajes y excursiones con publicidad efectiva todo el año.",
-                hero_cta1: "Agendar Diagnóstico",
-                hero_cta2: "Ver Soluciones",
-                stat_1: "Atención 24/7 ES / PT / EN",
-                stat_2: "Recupero de consultas",
-                stat_3: "Multiatención omnicanal",
-                card_tag: "Arquitectura Turismo 360°",
-                card_title: "Del anuncio a la reserva confirmada",
-                flow_s1_t: "Publicidad Efectiva & Canal Propio",
-                flow_s1_d: "Campañas validadas para atraer viajeros directos todo el año sin depender de una sola fuente.",
-                flow_s2_t: "Atención 24/7 + Calificación IA",
-                flow_s2_d: "Responde al instante en ES, PT o EN por texto y voz, filtra fechas/pasajeros y agenda el cierre.",
-                flow_s3_t: "Seguimiento, cierre y medición real",
-                flow_s3_d: "CRM Kanban, recordatorios automáticos y señales de venta real para escalar todo el año.",
-                why_1_t: "Omnicanalidad y multiatención sin cuellos de botella",
-                why_1_d: "Unificá WhatsApp, Instagram, Messenger, Web y llamadas en una sola bandeja. Atendé decenas de consultas simultáneas en segundos y construí tu propio canal directo predecible todo el año.",
-                why_2_t: "Ninguna consulta sin respuesta ni seguimiento",
-                why_2_d: "Cada turista que escribe fuera de hora o en otro idioma se pierde si tardás en responder. Nuestro CRM Kanban y Follow-Up automático reactivan cada cotización pendiente.",
-                why_3_t: "Atención instantánea 24/7 y cierre ordenado",
-                why_3_d: "La atención inteligente 24/7 responde disponibilidad, fechas, tarifas y medios de pago al instante, agenda confirmaciones y deja todo listo para cerrar paquetes, estadías o paseos.",
-                niche_eyebrow: "100% Especializados en Turismo",
-                niche_title: "Un mismo sistema para los 4 pilares del negocio turístico",
-                niche_sub: "Elige tu rubro para ver cómo generamos demanda propia predecible, atención 24/7 y reservas directas:",
-                tab_emisiva: "✈️ Agencias & Productores",
-                tab_independiente: "🧭 Receptivos & Touroperadores",
-                tab_grupales: "🏨 Posadas & Hoteles",
-                tab_multivendedor: "🚤 Excursiones & Paseos",
-                niche_sim_label: "Ejemplo de flujo comercial",
-                sim_client: "Viajero (Meta Ads):",
-                sim_ai: "Asistente Inteligente 24/7 (ES / PT / EN):",
-                eco_eyebrow: "Método Probado",
-                eco_title: "De principio a fin: captación, calificación y cierre predecible",
-                step_1_t: "Publicidad Efectiva & Creatividades",
-                step_1_d: "Creativos y anuncios dinámicos en Meta Ads para captar demanda directa constante en temporada alta y baja.",
-                step_2_t: "Central Omnicanal + Equipo 24/7",
-                step_2_d: "Asistentes inteligentes y equipo humano atendiendo WhatsApp, audio, llamadas, IG y Web en ES, PT e EN.",
-                step_3_t: "CRM Kanban & Seguimiento Activo",
-                step_3_d: "Ordena reservas y presupuestos en el Kanban, agenda llamadas de cierre y reactiva pendientes.",
-                step_4_t: "Cierre y Publicidad Efectiva",
-                step_4_d: "Cada reserva confirmada alimenta tus campañas (Meta CAPI) para atraer más compradores reales.",
-                plans_eyebrow: "Soluciones Llave en Mano",
-                plans_title: "Elige la solución ideal para tu estructura turística",
-                plans_sub: "Desde productores independientes, posadas y operadoras de paseos hasta agencias y receptivos con equipo comercial.",
-                p1_tag: "Nivel 1 · Captación & Base",
-                p1_title: "Starter Plan",
-                p1_desc: "Ideal para productores independientes, posadas boutique o prestadores de excursiones que quieren generar demanda directa predecible.",
-                p1_f1: "Puente Meta CAPI WhatsApp (Lead & Purchase).",
-                p1_f2: "Portal propio de auto-reconexión WhatsApp por QR.",
-                p1_f3: "Gestión integral de campañas en Meta Ads + creativos de conversión.",
-                p1_f4: "Soporte técnico y monitoreo continuo de tus líneas.",
-                p1_cta: "Solicitar cotización Starter →",
-                p2_badge: "LLAVE EN MANO · SIN PERMANENCIA",
-                p2_tag: "Nivel 2 · Ecosistema Completo",
-                p2_title: "Ecosistema Integral 360°",
-                p2_desc: "Para hoteles, posadas, receptivos y agencias que buscan captación, atención 24/7 y cierre de reservas directo a su cuenta sin cargas laborales.",
-                p2_f1: "Meta Ads + CAPI real sobre tu propio Business Manager y píxel + creatividades.",
-                p2_f2: "Atención 24/7: asistentes inteligentes + equipo humano de soporte, seguimiento y cierre (ES/PT/EN).",
-                p2_f3: "WhatsApp adicional dedicado (no tocamos tu línea principal) + control anti-overbooking.",
-                p2_f4: "Panel aislado con acceso Dueño/Supervisor, cobro directo a tu cuenta y puesta en marcha en 72 hs hábiles.",
-                p2_f5: "Sin contratos de permanencia obligatoria ni riesgos laborales; creación asistida en onboarding.",
-                p2_cta: "Solicitar Consultoría 360° →",
-                mod_eyebrow: "Módulos Adicionales",
-                mod_title: "Agrega herramientas según el crecimiento de tu operación",
-                m1_t: "Motor de Reseñas Maps",
-                m1_d: "Solicita reseñas automáticas post-viaje o estadía y filtra comentarios negativos antes de publicarse.",
-                m2_t: "Voz IA & Llamadas SIP",
-                m2_d: "Atiende llamadas entrantes en segundos, responde dudas y agenda confirmaciones 24/7.",
-                m3_t: "Reactivación & Grupos VIP",
-                m3_d: "Campañas controladas y grupos de ofertas para llenar salidas en temporada baja sin depender de terceros.",
-                m4_t: "Contact Center Multi-Puesto",
-                m4_d: "Central multi-agente con grabación de llamadas y trazabilidad completa para operadores grandes.",
-                faq_eyebrow: "Preguntas Frecuentes",
-                faq_title: "Resolvé tus dudas antes de la reunión",
-                faq_q1: "¿Sirve tanto para agencias como para hoteles, receptivos y excursiones?",
-                faq_a1: "Sí. Todos comparten los mismos cuatro cuellos de botella: publicidad que atraiga compradores reales, atención inmediata 24/7 (incluso en otro idioma), seguimiento ordenado y cierre directo. Adaptamos el flujo a tu tipo de reserva.",
-                faq_q2: "¿En qué se diferencia de un software contable o ERP turístico?",
-                faq_a2: "Un ERP ordena la administración interna después de vender. Turismo MKT es tu motor comercial (Front-Office): capta pasajeros con Meta Ads + CAPI, los atiende 24/7 con IA y te entrega la reserva lista para cargar en tu sistema o planilla.",
-                faq_q3: "¿Cómo ayuda Meta CAPI a escalar mis reservas?",
-                faq_a3: "En lugar de optimizar anuncios por clics o mensajes vacíos, enviamos a Meta cada reserva o seña real confirmada con su valor. Así el algoritmo aprende a buscar más viajeros con intención y capacidad de pago.",
-                faq_q4: "¿Tengo que entregar o arriesgar mi número principal de WhatsApp?",
-                faq_a4: "No. Conectamos una línea de WhatsApp adicional dedicada exclusivamente a la operación para tu total tranquilidad (no tocamos tu línea ni cuenta principal). Si no contás con Business Manager, correo SMTP o cuentas de respaldo, los creamos juntos en el onboarding.",
-                faq_q5: "¿Por qué no publican precios fijos en la web?",
-                faq_a5: "No es lo mismo una posada o prestador independiente que un receptivo o agencia con varios idiomas y canales. En una reunión de diagnóstico de 15 minutos armamos la propuesta exacta según tu operación, sin contratos de permanencia obligatoria.",
-                faq_q6: "¿Qué pasa si no tengo Business Manager, correo corporativo o cuentas de IA?",
-                faq_a6: "Nosotros creamos todo contigo en el onboarding (puesta en marcha en 72 horas hábiles). Además, nuestro equipo opera la captación, el seguimiento y el cierre por ti sin que tengas que contratar personal ni aprender herramientas técnicas.",
-                cta_title: "¿Quieres escalar tus reservas directas todo el año?",
-                cta_sub: "Agenda una reunión estratégica 1 a 1, revisamos tu ecosistema actual de consultas y te llevas un diagnóstico concreto para escalar tus reservas todo el año.",
-                cta_btn: "Agendar por WhatsApp",
-                cta_btn2: "Agendar Diagnóstico 15 min",
-                footer_desc: "Ecosistema Integral 360°: Captación Meta CAPI, Asistentes Inteligentes y Equipo Humano 24/7"
-            },
-            pt: {
-                nav_sub: "Ecossistema Turismo 360°",
-                omni_label: "Todos os seus canais em uma única central",
-                nav_niches: "Segmentos",
-                nav_method: "Como Funciona",
-                nav_plans: "Soluções",
-                nav_addons: "Módulos",
-                nav_faq: "Dúvidas",
-                nav_cta: "Agendar Reunión",
-                hero_badge: "Agências · Receptivos · Pousadas & Hotéis · Passeios",
-                hero_title: 'Converta cada consulta recebida em <span class="font-editorial italic font-normal text-amber-300 sm:whitespace-nowrap">uma reserva confirmada.</span>',
-                hero_desc: "Centralize toda a sua operação em um ecossistema inteligente com atendimento 24/7. Gerencie múltiplas consultas em paralelo e em todos os idiomas, faça follow-up automático e feche reservas de pacotes, hospedagens e passeios com tráfego eficaz o ano todo.",
-                hero_cta1: "Agendar Diagnóstico",
-                hero_cta2: "Ver Soluções",
-                stat_1: "Atendimento 24/7 PT / ES / EN",
-                stat_2: "Recuperação de cotações",
-                stat_3: "Escala com Meta CAPI",
-                card_tag: "Arquitetura Turismo 360°",
-                card_title: "Do anúncio à reserva confirmada",
-                flow_s1_t: "Tráfego Pago Eficaz & Canal Próprio",
-                flow_s1_d: "Campanhas validadas para atrair viajantes diretos o ano inteiro sem depender de uma única fonte.",
-                flow_s2_t: "Atendimento 24/7 + Qualificação IA",
-                flow_s2_d: "Responde na hora em PT, ES ou EN por texto e voz, filtra datas/pessoas e agenda o fechamento.",
-                flow_s3_t: "Reserva confirmada → Sinal para Meta CAPI",
-                flow_s3_d: "Cada venda real treina suas campanhas com o valor exato para gerar previsibilidade e escala.",
-                why_1_t: "Previsibilidade o ano todo sem dependência única",
-                why_1_d: "Depender só de plataformas externas ou da alta temporada trava seu crescimento. Com Meta CAPI treinado por reservas reais você constrói seu próprio canal direto escalável.",
-                why_2_t: "Nenhuma consulta sem resposta ou acompanhamento",
-                why_2_d: "O turista que escreve fora do horário ou em outro idioma fecha com quem responde primeiro. Nosso Kanban e Follow-Up automático reativam cada orçamento.",
-                why_3_t: "Atendimento instantâneo 24/7 e fechamento ágil",
-                why_3_d: "Sua equipe para de responder o básico e fala apenas com viajantes qualificados (datas, pessoas, orçamento e pagamento).",
-                niche_eyebrow: "100% Especializados em Turismo",
-                niche_title: "Um único sistema para os 4 pilares do turismo",
-                niche_sub: "Escolha seu segmento para ver como geramos demanda própria previsível, atendimento 24/7 e reservas diretas:",
-                tab_emisiva: "✈️ Agências & Consultores",
-                tab_independiente: "🧭 Receptivos & Operadoras",
-                tab_grupales: "🏨 Pousadas & Hotéis",
-                tab_multivendedor: "🚤 Passeios & Excursões",
-                niche_sim_label: "Exemplo de fluxo comercial",
-                sim_client: "Viajante (Meta Ads):",
-                sim_ai: "Assistente Inteligente 24/7 (PT / ES / EN):",
-                eco_eyebrow: "Método Comprovado",
-                eco_title: "De ponta a ponta: captação, qualificação e fechamento previsível",
-                step_1_t: "Anúncios Eficazes & Criativos",
-                step_1_d: "Criativos e anúncios dinâmicos no Meta Ads para atrair demanda direta constante na alta e na baixa temporada.",
-                step_2_t: "Central Omnichannel + Equipe 24/7",
-                step_2_d: "Assistentes inteligentes e equipe humana atendendo WhatsApp, áudio, ligações, IG e Web em PT, ES e EN.",
-                step_3_t: "CRM Kanban & Follow-Up Ativo",
-                step_3_d: "Organiza reservas e cotações no Kanban, agenda fechamentos e reativa pendências.",
-                step_4_t: "Meta CAPI & Métricas Reais",
-                step_4_d: "Envia cada reserva confirmada ao Meta Ads para multiplicar compradores reais.",
-                plans_eyebrow: "Soluções Chave na Mão",
-                plans_title: "Escolha o nível ideal para a sua operação",
-                plans_sub: "De consultores independentes, pousadas e empresas de passeios até agências e receptivos com equipe.",
-                p1_tag: "Nível 1 · Captação & Base",
-                p1_title: "Starter Plan",
-                p1_desc: "Ideal para consultores, pousadas boutique ou passeios que querem gerar demanda direta previsível.",
-                p1_f1: "Ponte Meta CAPI WhatsApp (Lead & Purchase).",
-                p1_f2: "Portal próprio de auto-reconexão WhatsApp via QR.",
-                p1_f3: "Gestão completa de campanhas no Meta Ads + criativos de conversão.",
-                p1_f4: "Suporte técnico e monitoramento contínuo das suas linhas.",
-                p1_cta: "Solicitar cotação Starter →",
-                p2_badge: "CHAVE NA MÃO · SEM FIDELIDADE",
-                p2_tag: "Nível 2 · Ecossistema Completo",
-                p2_title: "Ecossistema Integral 360°",
-                p2_desc: "Para pousadas, hotéis, receptivos e agências que buscam captação, atendimento 24/7 e fechamento direto na sua conta sem encargos CLT.",
-                p2_f1: "Meta Ads + CAPI real no seu próprio Business Manager e pixel + criativos.",
-                p2_f2: "Atendimento 24/7: assistentes inteligentes + equipe humana de suporte, follow-up e fechamento (PT/ES/EN).",
-                p2_f3: "WhatsApp adicional dedicado (não mexemos na sua linha principal) + controle anti-overbooking.",
-                p2_f4: "Painel isolado com acesso Dono/Supervisor, recebimento direto na sua conta e entrada no ar em 72h úteis.",
-                p2_f5: "Sem contrato de fidelidade nem risco trabalhista; criação assistida no onboarding.",
-                p2_cta: "Solicitar Consultoria 360° →",
-                mod_eyebrow: "Módulos Adicionais",
-                mod_title: "Adicione recursos conforme sua operação cresce",
-                m1_t: "Motor de Avaliações Maps",
-                m1_d: "Solicita avaliações automáticas pós-viagem e filtra comentários negativos antes de irem ao ar.",
-                m2_t: "Voz IA & Chamadas SIP",
-                m2_d: "Atende ligações em segundos, tira dúvidas e agenda confirmações 24/7.",
-                m3_t: "Reativação & Grupos VIP",
-                m3_d: "Campanhas controladas e grupos de ofertas para lotar saídas na baixa temporada.",
-                m4_t: "Contact Center Multi-Agente",
-                m4_d: "Central com gravação de chamadas e rastreabilidade completa para grandes operadoras.",
-                faq_eyebrow: "Perguntas Frequentes",
-                faq_title: "Tire suas dúvidas antes da reunião",
-                faq_q1: "Serve tanto para agências quanto para pousadas, receptivos e passeios?",
-                faq_a1: "Sim. Todos têm as mesmas 4 dores: anúncios que tragam compradores reais, atendimento imediato 24/7 (inclusive em outros idiomas), acompanhamento organizado e fechamento direto.",
-                faq_q2: "Qual a diferença para um ERP administrativo de turismo?",
-                faq_a2: "Um ERP organiza o financeiro depois da venda. O Turismo MKT é o seu motor comercial (Front-Office): capta viajantes com Meta Ads + CAPI, atende 24/7 com IA e entrega a reserva pronta.",
-                faq_q3: "Como o Meta CAPI ajuda a escalar minhas reservas?",
-                faq_a3: "Em vez de otimizar anúncios por cliques vazios, enviamos ao Meta cada reserva real confirmada com o valor. O algoritmo passa a buscar mais viajantes com real intenção de compra.",
-                faq_q4: "Preciso entregar ou arriscar o WhatsApp principal da minha empresa?",
-                faq_a4: "Não. Conectamos um número de WhatsApp adicional dedicado exclusivamente à operação para sua total tranquilidade (não mexemos na sua linha nem conta principal). Se não tiver Business Manager, e-mail SMTP ou contas de apoio, criamos tudo no onboarding.",
-                faq_q5: "Por que não há preços fixos no site?",
-                faq_a5: "Uma pousada ou operador local tem necessidade diferente de um receptivo ou agência com vários idiomas. Em uma reunião de diagnóstico de 15 minutos desenhamos a proposta exata, sem contrato de fidelidade.",
-                faq_q6: "E se eu não tiver Business Manager, e-mail SMTP ou contas de IA?",
-                faq_a6: "Nós criamos tudo com você no onboarding (entrada no ar em 72 horas úteis). Além disso, nossa equipe opera toda a captação, acompanhamento e fechamento para você, sem precisar contratar funcionários CLT nem aprender ferramentas técnicas.",
-                cta_title: "Quer escalar suas reservas diretas o ano todo?",
-                cta_sub: "Agende uma reunião estratégica 1 a 1, analisamos seu ecossistema atual de consultas e você recebe um diagnóstico concreto para escalar suas reservas o ano todo.",
-                cta_btn: "Agendar pelo WhatsApp",
-                cta_btn2: "Agendar Diagnóstico 15 min",
-                footer_desc: "Ecossistema Integral 360°: Captação Meta CAPI, Assistentes Inteligentes e Equipe Humana 24/7"
-            },
-            en: {
-                nav_sub: "360° Tourism Ecosystem",
-                omni_label: "All your channels in one central hub",
-                nav_niches: "Segments",
-                nav_method: "How It Works",
-                nav_plans: "Solutions",
-                nav_addons: "Add-ons",
-                nav_faq: "FAQ",
-                nav_cta: "Book Consultation",
-                hero_badge: "Agencies · DMCs · Hotels & Lodges · Tours & Excursions",
-                hero_title: 'Turn every incoming inquiry into <span class="font-editorial italic font-normal text-amber-300 sm:whitespace-nowrap">a confirmed booking.</span>',
-                hero_desc: "Centralize your entire operation in a smart 24/7 ecosystem. Handle multiple inquiries in parallel and in every language, automate follow-ups, and close package, hotel, and tour bookings with high-intent ads year-round.",
-                hero_cta1: "Book Strategy Call",
-                hero_cta2: "View Solutions",
-                stat_1: "24/7 Care EN / ES / PT",
-                stat_2: "Quote recovery",
-                stat_3: "Scale with Meta CAPI",
-                card_tag: "Tourism 360° Architecture",
-                card_title: "From ad click to confirmed booking",
-                flow_s1_t: "Effective Ads & Direct Channel",
-                flow_s1_d: "Validated campaigns attracting direct travelers year-round without single-platform dependency.",
-                flow_s2_t: "24/7 Support + AI Qualification",
-                flow_s2_d: "Replies instantly in EN, ES, or PT via text & voice, qualifies dates/guests, and books closing calls.",
-                flow_s3_t: "Booking confirmed → Signal to Meta CAPI",
-                flow_s3_d: "Every real booking trains your ads with exact revenue values for predictable scaling.",
-                why_1_t: "Year-round predictability without single-channel risk",
-                why_1_d: "Relying only on third-party platforms or peak season caps your growth. With Meta CAPI trained on real bookings, you own a scalable direct channel.",
-                why_2_t: "Zero unanswered inquiries or lost quotes",
-                why_2_d: "After-hours or foreign-language travelers book with whoever replies first. Our Kanban CRM and automated Follow-Up reactivate every pending quote.",
-                why_3_t: "Instant 24/7 care & structured closing",
-                why_3_d: "Your team stops answering repetitive basics and only talks to qualified travelers (dates, party size, budget, and payment).",
-                niche_eyebrow: "100% Built for Tourism",
-                niche_title: "One commercial engine for all 4 tourism pillars",
-                niche_sub: "Select your business type to see how we drive predictable direct bookings and 24/7 service:",
-                tab_emisiva: "✈️ Travel Agencies & Advisors",
-                tab_independiente: "🧭 DMCs & Tour Operators",
-                tab_grupales: "🏨 Boutique Hotels & Lodges",
-                tab_multivendedor: "🚤 Tours & Excursions",
-                niche_sim_label: "Commercial flow example",
-                sim_client: "Traveler (Meta Ads):",
-                sim_ai: "24/7 Smart Assistant (EN / ES / PT):",
-                eco_eyebrow: "Proven Method",
-                eco_title: "End-to-end: acquisition, qualification, and predictable closing",
-                step_1_t: "High-Intent Ads & Creatives",
-                step_1_d: "Dynamic Meta Ads and creatives bringing steady direct demand across both peak and shoulder seasons.",
-                step_2_t: "Omnichannel Hub + 24/7 Team",
-                step_2_d: "Smart assistants and human closing specialists handling WhatsApp, voice, IG, and Web in EN, ES, and PT.",
-                step_3_t: "Kanban CRM & Active Follow-Up",
-                step_3_d: "Organizes inquiries and bookings in Kanban, books closing calls, and reactivates stalled quotes.",
-                step_4_t: "Meta CAPI & Real Attribution",
-                step_4_d: "Sends every confirmed deposit or booking back to Meta Ads to scale real buyers.",
-                plans_eyebrow: "Turnkey Solutions",
-                plans_title: "Choose the right setup for your tourism operation",
-                plans_sub: "From independent advisors, boutique lodges, and excursion operators to full DMCs and travel agencies.",
-                p1_tag: "Tier 1 · Acquisition & Base",
-                p1_title: "Starter Plan",
-                p1_desc: "Built for solo advisors, boutique lodges, or excursion providers looking for predictable direct demand.",
-                p1_f1: "Meta CAPI WhatsApp Bridge (Lead & Purchase).",
-                p1_f2: "Dedicated QR Auto-Reconnect WhatsApp portal.",
-                p1_f3: "Full Meta Ads campaign management + conversion creatives.",
-                p1_f4: "Continuous technical monitoring & support.",
-                p1_cta: "Request Starter quote →",
-                p2_badge: "TURNKEY · NO LOCK-IN",
-                p2_tag: "Tier 2 · Full Ecosystem",
-                p2_title: "360° Integral Ecosystem",
-                p2_desc: "For hotels, lodges, DMCs, and travel agencies seeking 24/7 multilingual care and direct bookings with zero payroll overhead.",
-                p2_f1: "Meta Ads + real CAPI on your own Business Manager & Pixel + ad creatives.",
-                p2_f2: "24/7 Service: smart assistants + human support, follow-up & closing team (EN/ES/PT).",
-                p2_f3: "Dedicated additional WhatsApp line (we never touch your main number) + anti-overbooking.",
-                p2_f4: "Isolated hub with Owner/Supervisor access, direct payouts to your bank, live in 72 business hours.",
-                p2_f5: "No long-term contracts or labor liabilities; assisted onboarding setup.",
-                p2_cta: "Request 360° Consultation →",
-                mod_eyebrow: "Optional Add-ons",
-                mod_title: "Add capabilities as your operation scales",
-                m1_t: "Google Maps Review Engine",
-                m1_d: "Requests post-trip reviews automatically and filters negative feedback before publishing.",
-                m2_t: "AI Voice & SIP Trunking",
-                m2_d: "Answers inbound calls in seconds, resolves questions, and books confirmations 24/7.",
-                m3_t: "Reactivation & VIP Groups",
-                m3_d: "Controlled broadcasts and VIP deal groups to fill shoulder-season capacity.",
-                m4_t: "Multi-Seat Contact Center",
-                m4_d: "Multi-agent central with call recording and full tracking for larger operators.",
-                faq_eyebrow: "FAQ",
-                faq_title: "Questions answered before our call",
-                faq_q1: "Does it work for agencies, hotels, DMCs, and excursion operators alike?",
-                faq_a1: "Yes. All four share the exact same bottlenecks: high-intent ads, instant 24/7 multilingual service, structured follow-up, and predictable direct bookings.",
-                faq_q2: "How is this different from a back-office travel ERP?",
-                faq_a2: "An ERP handles accounting after a sale. Turismo MKT is your commercial front-office engine: it acquires travelers via Meta Ads + CAPI, qualifies 24/7 with AI, and hands you ready-to-book reservations.",
-                faq_q3: "How does Meta CAPI help scale bookings?",
-                faq_a3: "Instead of optimizing ads for empty clicks, we send Meta every real confirmed booking with its revenue value so the algorithm finds more ready buyers.",
-                faq_q4: "Do I have to change my WhatsApp number?",
-                faq_a4: "No. We connect your existing number via our Auto-Reconnect Portal and unify Instagram Direct, Facebook Messenger, and Web in one inbox.",
-                faq_q5: "Why is pricing custom-quoted?",
-                faq_a5: "A boutique lodge, a tour operator, and a multi-agent DMC have different volumes. In a 15-minute strategy call we tailor an exact plan.",
-                faq_q6: "What if I don't have a Business Manager, SMTP email, or AI accounts?",
-                faq_a6: "We set everything up with you during onboarding (live in 72 business hours). Better yet, our team runs the ads, 24/7 follow-up, and booking closing for you—no hiring or technical setup required.",
-                cta_title: "Ready to scale your direct bookings year-round?",
-                cta_sub: "Book a 1-on-1 strategy session—we will audit your current inquiry ecosystem and deliver a concrete roadmap to scale your bookings year-round.",
-                cta_btn: "Book via WhatsApp",
-                cta_btn2: "Book 15-min Audit",
-                footer_desc: "360° Acquisition, 24/7 AI Service & Direct Bookings Ecosystem for Tourism"
-            }
+  <!-- Método -->
+  <section id="como-funciona">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Método TMKT</div>
+        <h2>Da estratégia à otimização: 5 etapas conectadas para gerar vendas reais</h2>
+        <p>Não executamos anúncios soltos. Conectamos posicionamento, comunicação nativa, aquisição e fechamento em uma única engrenagem.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <div class="step-num">01 • Estratégia</div>
+            <h3>Mapeamento</h3>
+            <p>Estudamos sua operação, diferenciais, preços e concorrentes antes de investir um real em anúncio.</p>
+          </div>
+          <div class="step-tags"><span>Empresa</span><span>Preços</span><span>Destino</span><span>Público</span></div>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-num">02 • Comunicação</div>
+            <h3>Espanhol Nativo</h3>
+            <p>Transformamos sua experiência em desejo com comunicação adaptada ao turista hispano e nacional.</p>
+          </div>
+          <div class="step-tags"><span>Roteiros</span><span>Vídeos</span><span>Artes</span><span>Copies</span></div>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-num">03 • Aquisição</div>
+            <h3>Meta + Google</h3>
+            <p>Meta Ads para despertar desejo e Google Ads para capturar quem já está buscando o passeio.</p>
+          </div>
+          <div class="step-tags"><span>Meta Ads</span><span>Google Ads</span><span>Destinos</span></div>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-num">04 • Conversão</div>
+            <h3>Landing + WhatsApp</h3>
+            <p>Páginas rápidas que filtram curiosos e conduzem direto à reserva com Píxel + CAPI.</p>
+          </div>
+          <div class="step-tags"><span>Landing Page</span><span>CAPI</span><span>WhatsApp</span></div>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-num">05 • Otimização</div>
+            <h3>Escala Real</h3>
+            <p>Acompanhamos criativos, mercados e vendas fechadas para reduzir o custo por reserva.</p>
+          </div>
+          <div class="step-tags"><span>Dados Reais</span><span>Testes</span><span>Escala</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 8px;">
+    <div class="container">
+      <div class="eq-box">
+        <div class="eq-card">
+          <h4>1. Lead não paga boleto. Venda paga.</h4>
+          <p>Nosso foco não é jogar curiosos no seu WhatsApp. Estruturamos anúncios e páginas para atrair turistas com intenção real de compra.</p>
+        </div>
+        <div class="eq-plus">+</div>
+        <div class="eq-card">
+          <h4>2. Fechamento na mesma língua (Nosso Diferencial)</h4>
+          <p>Você escolhe: ou sua equipe atende os leads prontos, ou <strong>nossa equipe assume o atendimento em espanhol e entrega a venda fechada no seu caixa</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 Modalidades -->
+  <section id="modalidades" class="bg-soft">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">2 Formatos de Trabalho</div>
+        <h2>Escolha se a sua equipe atende ou se nós fechamos as vendas por você</h2>
+        <p>Em ambos os formatos, BM, Píxel, Landing e base de clientes são 100% seus e o pagamento entra direto na sua empresa.</p>
+      </div>
+
+      <div class="mods">
+        <div class="mod-card">
+          <div>
+            <span class="mod-tag">Modalidade 1 • Você Atende</span>
+            <h3>Captação &amp; Estrutura</h3>
+            <p class="desc">Ideal para empresas que já têm equipe comercial bilíngue e querem fluxo diário de turistas qualificados no WhatsApp.</p>
+            <ul class="mod-list">
+              <li>✅ Gestão de Meta Ads + Google Ads na sua conta</li>
+              <li>✅ Landing Page rápida em espanhol/português</li>
+              <li>✅ Criativos e roteiros de vídeo direcionados</li>
+              <li>✅ Pré-filtro de datas, pessoas e perfil</li>
+              <li>✅ Leads chegam direto no seu WhatsApp</li>
+            </ul>
+          </div>
+          <a href="#diagnostico" class="btn btn-primary">Quero saber mais sobre a Modalidade 1</a>
+        </div>
+
+        <div class="mod-card featured">
+          <div>
+            <span class="mod-tag">Modalidade 2 • Diferencial Exclusivo</span>
+            <h3>Nós Vendemos por Você</h3>
+            <p class="desc">Para quem está na operação (no mar ou na rua) e perde reservas por não falar espanhol ou responder tarde.</p>
+            <ul class="mod-list">
+              <li>✅ Tudo da Modalidade 1 incluso</li>
+              <li>✅ <strong>Nossa equipe atende e fecha a venda em espanhol</strong></li>
+              <li>✅ Follow-up humano até confirmar a reserva</li>
+              <li>✅ Cliente enviado pagando direto nos seus canais</li>
+              <li>✅ Alinhamento total com a sua agenda e disponibilidade</li>
+            </ul>
+          </div>
+          <a href="#diagnostico" class="btn btn-primary">Quero saber mais sobre a Modalidade 2</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Baixa Temporada -->
+  <section id="temporada">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Baixa Temporada &amp; Dias de Semana</div>
+        <h2>A próxima temporada não começa em dezembro: ela é construída antes</h2>
+        <p>Quem espera o verão chegar entra na disputa junto com todo mundo. Estruturar antes garante demanda de segunda a quinta e entre março e novembro.</p>
+      </div>
+      <div class="vs-grid">
+        <div class="vs-box">
+          <h3>❌ Operação Reativa</h3>
+          <ul>
+            <li>• Espera o movimento aparecer na praia ou no píer</li>
+            <li>• Fica parada de segunda a quinta e na baixa temporada</li>
+            <li>• Perde turistas hispânicos por barreira de idioma</li>
+            <li>• Depende de indicações e repasses de terceiros</li>
+          </ul>
+        </div>
+        <div class="vs-box good">
+          <h3>✅ Operação Estratégica com a TMKT</h3>
+          <ul>
+            <li>• Capta o turista hispano enquanto ainda planeja ou já chegou</li>
+            <li>• Preenche dias úteis e baixa temporada com antecedência</li>
+            <li>• Atendimento rápido e persuasivo em espanhol nativo</li>
+            <li>• Canal próprio, ativos seus e caixa direto na empresa</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Para quem é + Bandeiras -->
+  <section id="para-quem" class="bg-soft">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Alinhamento de Expectativa</div>
+        <h2>Para quem faz sentido trabalhar com a TMKT?</h2>
+        <p>Preferimos ser transparentes desde o primeiro contato para que a parceria gere retorno real para ambos os lados.</p>
+      </div>
+      <div class="vs-grid">
+        <div class="vs-box good">
+          <h3>✅ Faz sentido para você se:</h3>
+          <ul>
+            <li>• Sua operação já roda e entrega uma experiência validada</li>
+            <li>• Você quer crescer com previsibilidade fora dos picos de verão</li>
+            <li>• Quer atrair turistas hispânicos de maior ticket e brasileiros</li>
+            <li>• Está disposto a investir em anúncios direto na sua conta</li>
+          </ul>
+        </div>
+        <div class="vs-box bad">
+          <h3>❌ Ainda não é o momento se:</h3>
+          <ul>
+            <li>• A empresa ainda está apenas na ideia, sem operação ativa</li>
+            <li>• Não tem estrutura mínima para receber os clientes confirmados</li>
+            <li>• Procura promessa mágica de vendas garantidas sem investir</li>
+            <li>• Não quer construir canal próprio de aquisição</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:46px;">
+        <div class="sec-kicker">Conexões Internacionais Ativas</div>
+        <h3 style="font-size:22px; font-weight:800; color:var(--navy); margin-bottom:8px;">Seu próximo cliente pode estar em um destes países agora</h3>
+        <div class="cities">
+          <span class="city-pill"><img src="https://flagcdn.com/w40/ar.png" alt="AR" />Argentina (Buenos Aires)</span>
+          <span class="city-pill"><img src="https://flagcdn.com/w40/cl.png" alt="CL" />Chile (Santiago)</span>
+          <span class="city-pill"><img src="https://flagcdn.com/w40/uy.png" alt="UY" />Uruguai (Montevidéu)</span>
+          <span class="city-pill"><img src="https://flagcdn.com/w40/py.png" alt="PY" />Paraguai (Assunção)</span>
+          <span class="city-pill"><img src="https://flagcdn.com/w40/co.png" alt="CO" />Colômbia (Bogotá)</span>
+          <span class="city-pill"><img src="https://flagcdn.com/w40/pe.png" alt="PE" />Peru (Lima)</span>
+          <span class="city-pill"><img src="https://flagcdn.com/w40/es.png" alt="ES" />Espanha (Madri)</span>
+          <span class="city-pill"><img src="https://flagcdn.com/w40/br.png" alt="BR" />Brasil (SP &amp; Nordeste)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Perguntas Frequentes</div>
+        <h2>Dúvidas comuns antes de começar</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Preciso falar espanhol na minha equipe?</summary>
+          <p>Não obrigatoriamente. Na Modalidade 1 você atende se já tiver equipe; na Modalidade 2 nossa equipe comercial cuida de todo o atendimento e fechamento em espanhol para você.</p>
+        </details>
+        <details>
+          <summary>Vocês atendem Bahia, Nordeste e todo o Brasil?</summary>
+          <p>Sim! Atendemos operações em todo o Brasil, com foco especial nos destinos do Norte e Nordeste mais buscados por turistas da América do Sul e Espanha.</p>
+        </details>
+        <details>
+          <summary>Como funciona o investimento em anúncios?</summary>
+          <p>A verba de mídia paga é investida 100% direto na sua própria conta do Meta e do Google Ads, nunca passa pela agência. No diagnóstico recomendamos o piso ideal para o seu destino.</p>
+        </details>
+        <details>
+          <summary>Os pagamentos das reservas passam por vocês?</summary>
+          <p>Não. O turista fecha e paga diretamente pelos seus próprios canais e condições comerciais.</p>
+        </details>
+        <details>
+          <summary>Vocês garantem um número fixo de vendas?</summary>
+          <p>Nenhuma agência séria promete vendas garantidas sem analisar operação, oferta e verba. Nosso compromisso é construir e otimizar uma estrutura de captação (e fechamento na Modalidade 2) de alta conversão com base em dados reais.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot-inner">
+      <div class="foot-brand">
+        <img src="logo-turismomkt.png" alt="TMKT" />
+        <span>TMKT (Turismo MKT) • Captação &amp; Vendas em Espanhol para Turismo</span>
+      </div>
+      <div>
+        WhatsApp Comercial: +54 9 11 5843-2412 •
+        <a href="privacy-policy.html" style="color:#cbd5e1; text-decoration:underline;">Privacidade</a> •
+        <a href="terms.html" style="color:#cbd5e1; text-decoration:underline;">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const WEBHOOK_URL = 'https://apicore.turismomkt.com/webhook/tmkt-landing-agencia';
+      const WA_NUMBER = '5491158432412';
+
+      const params = new URLSearchParams(window.location.search);
+      const keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid'];
+      const tracking = {};
+      keys.forEach((k) => {
+        const val = params.get(k);
+        if (val) sessionStorage.setItem('tmkt_' + k, val);
+        tracking[k] = sessionStorage.getItem('tmkt_' + k) || '';
+      });
+
+      const form = document.getElementById('leadForm');
+      const submitBtn = document.getElementById('submitBtn');
+      const successBox = document.getElementById('successBox');
+      const afterSubmitWa = document.getElementById('afterSubmitWa');
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Enviando...';
+
+        const payload = {
+          nome: document.getElementById('nome').value.trim(),
+          whatsapp: document.getElementById('whatsapp').value.trim(),
+          empresa: document.getElementById('empresa').value.trim(),
+          segmento: document.getElementById('segmento').value,
+          faturamento: document.getElementById('faturamento').value,
+          ...tracking,
+          page_url: window.location.href,
         };
 
-        const nichesData = {
-            es: {
-                emisiva: {
-                    badge: "Agencias de Viajes & Productores Independientes",
-                    heading: "Publicidad efectiva, calificación 24/7 y cierre ordenado sin perder cotizaciones",
-                    body: "Cuando pautás paquetes, escapadas o salidas grupales, el volumen de mensajes satura a tu equipo. Nuestra IA califica destino, fechas, pasajeros y cuotas en segundos, y entrena a Meta CAPI con cada seña real para escalar tus ventas.",
-                    bullets: [
-                        "✓ Atención inmediata 24/7 incluso noches, fines de semana y feriados.",
-                        "✓ Seguimiento automático a las 24h y 72h sobre presupuestos enviados.",
-                        "✓ Meta CAPI optimiza tus anuncios por señas reales, no por clics."
-                    ],
-                    cta: "Quiero ver cómo aplica a mi negocio",
-                    chatIn: "Hola! Info y precio del paquete a Brasil que vi en Instagram?",
-                    chatOut: "¡Hola! Qué lindo destino ✈️ Para pasarte la cotización exacta: ¿para qué fechas estiman viajar, cuántas personas son (adultos/menores) y desde qué ciudad salen?",
-                    capi: "✅ Meta CAPI: Purchase enviado",
-                    val: "USD 2.850"
-                },
-                independiente: {
-                    badge: "Receptivos & Touroperadores en Destino",
-                    heading: "Captá y cerrá agencias y viajeros internacionales en ES / PT / EN sin demoras",
-                    body: "Dejá de perder reservas por responder tarde o por barrera idiomática cuando llegan consultas de otros países. Centralizamos WhatsApp, Instagram y Web con IA multilingüe, CRM Kanban y canal propio predecible todo el año.",
-                    bullets: [
-                        "✓ Respuesta instantánea en Español, Portugués e Inglés 24/7.",
-                        "✓ Calificación de traslados, circuitos, fechas y cantidad de pasajeros.",
-                        "✓ Previsibilidad en temporada baja con campañas directas entrenadas por CAPI."
-                    ],
-                    cta: "Quiero aplicarlo en mi receptivo",
-                    chatIn: "¡Hola! Somos 4 adultos llegando el martes, ¿hacen traslado privado desde el aeropuerto + city tour?",
-                    chatOut: "¡Hola! Bienvenidos 🌴 Sí, tenemos van privada disponible para el martes. ¿Me pasás el horario de vuelo y el nombre del hotel así te envío la tarifa exacta y confirmamos?",
-                    capi: "✅ Meta CAPI: Schedule + Purchase",
-                    val: "USD 640"
-                },
-                grupales: {
-                    badge: "Posadas & Hoteles Boutique",
-                    heading: "Llená habitaciones en temporada alta y baja con un canal directo predecible",
-                    body: "No dependas únicamente del tráfico de terceros ni de la suerte de la temporada. Generá tu propia demanda directa por Meta Ads + CAPI, respondé consultas de disponibilidad en 3 idiomas 24/7 y reactivá huéspedes por WhatsApp.",
-                    bullets: [
-                        "✓ Atención 24/7 en Español, Portugués e Inglés para turistas extranjeros.",
-                        "✓ Calificación automática de check-in, check-out, huéspedes y tipo de habitación.",
-                        "✓ Canal directo propio para activar ocupación cuando baja la demanda orgánica."
-                    ],
-                    cta: "Quiero escalar mis reservas directas",
-                    chatIn: "Hola! Tienen habitación disponible para 2 adultos y 1 menor del 12 al 18 de enero?",
-                    chatOut: "¡Hola! Sí, tenemos disponibilidad del 12 al 18 de enero con desayuno incluido 🏨 ¿Preferís habitación vista jardín o frente al mar así te paso la tarifa directa y link de reserva?",
-                    capi: "✅ Meta CAPI: Purchase enviado",
-                    val: "USD 1.420"
-                },
-                multivendedor: {
-                    badge: "Excursiones, Paseos & Traslados",
-                    heading: "Cerrá cupos diarios en minutos por WhatsApp antes de que el turista elija otro paseo",
-                    body: "En paseos, lanchas, buggies y excursiones, el turista decide en el momento. Quien responde primero en su idioma se queda con la reserva. Automatizamos disponibilidad, punto de encuentro, señas y reseñas post-paseo.",
-                    bullets: [
-                        "✓ Respuesta en menos de 10 segundos con horarios, qué incluye y valores.",
-                        "✓ Confirmación de cupo y recordatorio automático antes de la salida.",
-                        "✓ Motor de Reseñas Google Maps automático al finalizar la experiencia."
-                    ],
-                    cta: "Quiero llenar más salidas diarias",
-                    chatIn: "Hola! Cuánto sale el paseo en lancha para mañana para 4 personas y a qué hora sale?",
-                    chatOut: "¡Hola! Mañana tenemos salida a las 09:30 hs desde el muelle central 🚤 Para 4 personas te queda reservado al instante. ¿Querés que te bloquee los 4 lugares ahora?",
-                    capi: "✅ Meta CAPI: Purchase enviado",
-                    val: "USD 320"
-                }
-            },
-            pt: {
-                emisiva: {
-                    badge: "Agências de Viagens & Consultores",
-                    heading: "Tráfego eficaz, qualificação 24/7 e fechamento organizado sem perder cotações",
-                    body: "Quando você anuncia pacotes ou saídas em grupo, o volume de mensagens trava sua equipe. Nossa IA qualifica destino, datas, passageiros e pagamento em segundos, e treina o Meta CAPI com cada venda real.",
-                    bullets: [
-                        "✓ Atendimento imediato 24/7 inclusive noites, fins de semana e feriados.",
-                        "✓ Follow-up automático em 24h e 72h para orçamentos enviados.",
-                        "✓ Meta CAPI otimiza seus anúncios por vendas reais, não por cliques."
-                    ],
-                    cta: "Quero aplicar na minha agência",
-                    chatIn: "Olá! Qual o valor e detalhes do pacote que vi no Instagram?",
-                    chatOut: "Olá! Que ótimo destino ✈️ Para passar a cotação exata: quais datas vocês pretendem viajar, quantas pessoas são e de qual cidade saem?",
-                    capi: "✅ Meta CAPI: Purchase enviado",
-                    val: "USD 2.850"
-                },
-                independiente: {
-                    badge: "Receptivos & Operadoras no Destino",
-                    heading: "Capte e feche turistas estrangeiros e agências em PT / ES / EN sem demora",
-                    body: "Pare de perder reservas por demora ou barreira de idioma quando chegam turistas da Argentina, Chile ou Europa. Centralizamos WhatsApp, Instagram e Web com IA multilíngue e canal próprio previsível o ano todo.",
-                    bullets: [
-                        "✓ Resposta instantânea em Português, Espanhol e Inglês 24/7.",
-                        "✓ Qualificação de transfers, roteiros, datas e número de passageiros.",
-                        "✓ Previsibilidade na baixa temporada com campanhas diretas via CAPI."
-                    ],
-                    cta: "Quero aplicar no meu receptivo",
-                    chatIn: "Olá! Somos 4 adultos chegando na terça-feira, vocês fazem transfer privativo do aeroporto + city tour?",
-                    chatOut: "Olá! Sejam bem-vindos 🌴 Sim, temos van privativa disponível para terça. Pode me passar o horário do voo e o hotel para eu enviar o valor exato e confirmar?",
-                    capi: "✅ Meta CAPI: Schedule + Purchase",
-                    val: "USD 640"
-                },
-                grupales: {
-                    badge: "Pousadas & Hotéis Boutique",
-                    heading: "Lote quartos na alta e na baixa temporada com um canal direto previsível",
-                    body: "Não dependa apenas de plataformas externas ou da sorte da temporada. Gere sua própria demanda direta com Meta Ads + CAPI, atenda consultas em 3 idiomas 24/7 e reative hóspedes pelo WhatsApp.",
-                    bullets: [
-                        "✓ Atendimento 24/7 em Português, Espanhol e Inglês para estrangeiros.",
-                        "✓ Qualificação automática de check-in, check-out, hóspedes e categoria.",
-                        "✓ Canal direto próprio para gerar ocupação quando a demanda orgânica cai."
-                    ],
-                    cta: "Quero escalar reservas diretas",
-                    chatIn: "Olá! Vocês têm quarto disponível para 2 adultos e 1 criança de 12 a 18 de janeiro?",
-                    chatOut: "Olá! Sim, temos disponibilidade de 12 a 18 de janeiro com café da manhã incluso 🏨 Prefere vista jardim ou frente mar para eu te passar a tarifa direta?",
-                    capi: "✅ Meta CAPI: Purchase enviado",
-                    val: "USD 1.420"
-                },
-                multivendedor: {
-                    badge: "Passeios, Excursões & Transfers",
-                    heading: "Feche vagas diárias em minutos no WhatsApp antes que o turista feche com outro",
-                    body: "Em passeios de lancha, buggy e excursões, o turista decide na hora. Quem responde primeiro no idioma dele fecha a vaga. Automatizamos horários, roteiro, sinal e avaliações pós-passeio.",
-                    bullets: [
-                        "✓ Resposta em menos de 10 segundos com horários, roteiro e valores.",
-                        "✓ Confirmação de vaga e lembrete automático antes da saída.",
-                        "✓ Motor de Avaliações no Google Maps automático após o passeio."
-                    ],
-                    cta: "Quero lotar minhas saídas diárias",
-                    chatIn: "Olá! Quanto custa o passeio de lancha amanhã para 4 pessoas e que horas sai?",
-                    chatOut: "Olá! Amanhã saímos às 09h30 do píer central 🚤 Para 4 pessoas reservamos na hora. Quer que eu já bloqueie as 4 vagas para você?",
-                    capi: "✅ Meta CAPI: Purchase enviado",
-                    val: "USD 320"
-                }
-            },
-            en: {
-                emisiva: {
-                    badge: "Travel Agencies & Independent Advisors",
-                    heading: "High-intent ads, 24/7 qualification & structured closing with zero lost quotes",
-                    body: "When promoting packages or group departures, inquiry volume overwhelms your team. Our AI qualifies destination, dates, party size, and budget in seconds while training Meta CAPI on real deposits.",
-                    bullets: [
-                        "✓ Instant 24/7 response across nights, weekends, and holidays.",
-                        "✓ Automated 24h and 72h follow-up on sent proposals.",
-                        "✓ Meta CAPI optimizes campaigns for real bookings, not clicks."
-                    ],
-                    cta: "Apply this to my agency",
-                    chatIn: "Hi! Can I get info & pricing for the group trip I saw on Instagram?",
-                    chatOut: "Hello! Great choice ✈️ To send an exact quote: what travel dates are you looking at, how many travelers, and what city are you flying from?",
-                    capi: "✅ Meta CAPI: Purchase sent",
-                    val: "USD 2,850"
-                },
-                independiente: {
-                    badge: "DMCs & Inbound Tour Operators",
-                    heading: "Capture and close international agencies & travelers in EN / ES / PT instantly",
-                    body: "Stop losing bookings to slow replies or language barriers. We unify WhatsApp, Instagram, and Web with multilingual AI, Kanban CRM, and a predictable direct acquisition channel year-round.",
-                    bullets: [
-                        "✓ Instant 24/7 replies in English, Spanish, and Portuguese.",
-                        "✓ Qualifies transfers, multi-day circuits, dates, and group size.",
-                        "✓ Predictable shoulder-season pipeline via CAPI-trained campaigns."
-                    ],
-                    cta: "Apply this to my DMC",
-                    chatIn: "Hi! We are 4 adults arriving Tuesday—do you offer private airport transfers and a city tour?",
-                    chatOut: "Hello! Welcome 🌴 Yes, we have a private van available for Tuesday. Could you share your flight arrival time and hotel so I can send the exact rate and confirm?",
-                    capi: "✅ Meta CAPI: Schedule + Purchase",
-                    val: "USD 640"
-                },
-                grupales: {
-                    badge: "Boutique Hotels & Lodges",
-                    heading: "Fill rooms across peak and shoulder seasons with a predictable direct channel",
-                    body: "Stop relying solely on third-party platforms or seasonal spikes. Build your own direct booking demand via Meta Ads + CAPI, answer room inquiries 24/7 in 3 languages, and reactivate past guests.",
-                    bullets: [
-                        "✓ 24/7 multilingual service (EN/ES/PT) for international guests.",
-                        "✓ Auto-qualifies check-in, check-out, guests, and room preference.",
-                        "✓ Direct booking channel you can scale whenever occupancy dips."
-                    ],
-                    cta: "Scale my direct hotel bookings",
-                    chatIn: "Hi! Do you have a room available for 2 adults and 1 child from Jan 12 to 18?",
-                    chatOut: "Hello! Yes, we have availability Jan 12–18 with breakfast included 🏨 Would you prefer garden view or oceanfront so I can send the direct rate?",
-                    capi: "✅ Meta CAPI: Purchase sent",
-                    val: "USD 1,420"
-                },
-                multivendedor: {
-                    badge: "Tours, Excursions & Transfers",
-                    heading: "Lock in daily spots in minutes on WhatsApp before travelers book elsewhere",
-                    body: "For boat trips, buggies, and day tours, travelers book with whoever replies first in their language. We automate schedules, inclusions, deposits, and post-tour Google reviews.",
-                    bullets: [
-                        "✓ Sub-10-second response with departure times, inclusions, and pricing.",
-                        "✓ Instant spot confirmation and automated pre-departure reminders.",
-                        "✓ Automated Google Maps review requests right after the tour."
-                    ],
-                    cta: "Fill more daily departures",
-                    chatIn: "Hi! How much is tomorrow's boat tour for 4 people and what time do you depart?",
-                    chatOut: "Hello! Tomorrow we depart at 9:30 AM from the main pier 🚤 We have 4 spots open right now. Shall I lock them in for you?",
-                    capi: "✅ Meta CAPI: Purchase sent",
-                    val: "USD 320"
-                }
-            }
-        };
-
-        let currentLang = "es";
-        let currentNiche = "emisiva";
-
-        function setLang(lang) {
-            currentLang = lang;
-            document.documentElement.lang = lang;
-            ["es", "pt", "en"].forEach(l => {
-                const b = document.getElementById("btn-" + l);
-                b.className = l === lang
-                    ? "px-2.5 py-1 rounded-md transition-colors lang-active"
-                    : "px-2.5 py-1 rounded-md transition-colors text-inkSoft hover:text-ink";
-            });
-            document.querySelectorAll("[data-i18n]").forEach(el => {
-                const key = el.getAttribute("data-i18n");
-                if (i18n[lang] && i18n[lang][key]) {
-                    el.innerHTML = i18n[lang][key];
-                }
-            });
-            selectNiche(currentNiche);
+        try {
+          await fetch(WEBHOOK_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+        } catch (err) {
+          console.warn('Webhook fallback:', err);
         }
 
-        function selectNiche(niche) {
-            currentNiche = niche;
-            ["emisiva", "independiente", "grupales", "multivendedor"].forEach(n => {
-                const btn = document.getElementById("tab-" + n);
-                btn.className = n === niche
-                    ? "px-4 py-2.5 rounded-xl border text-sm font-semibold transition-all tab-active"
-                    : "px-4 py-2.5 rounded-xl border border-ink/15 bg-white text-ink text-sm font-semibold transition-all hover:border-ink/40";
-            });
-            const data = nichesData[currentLang][niche];
-            document.getElementById("niche-badge").textContent = data.badge;
-            document.getElementById("niche-heading").textContent = data.heading;
-            document.getElementById("niche-body").textContent = data.body;
-            document.getElementById("niche-bullets").innerHTML = data.bullets.map(b => `<li>${b}</li>`).join("");
-            document.getElementById("niche-cta-text").textContent = data.cta;
-            document.getElementById("niche-cta").href = "https://wa.me/5491158432412?text=" + encodeURIComponent("Hola Turismo MKT, " + data.cta);
-            document.getElementById("niche-chat-in").textContent = data.chatIn;
-            document.getElementById("niche-chat-out").textContent = data.chatOut;
-            document.getElementById("niche-capi-event").textContent = data.capi;
-            document.getElementById("niche-capi-val").textContent = data.val;
-        }
-
-        function toggleFaq(idx) {
-            const el = document.getElementById("faq-a-" + idx);
-            el.classList.toggle("hidden");
-        }
-
-        selectNiche("emisiva");
-    </script>
+        const waMsg = encodeURIComponent(
+          `Olá! Acabei de preencher o diagnóstico no site da TMKT.\nNome: ${payload.nome}\nEmpresa: ${payload.empresa}\nSegmento: ${payload.segmento}\nFaturamento: ${payload.faturamento}`
+        );
+        afterSubmitWa.href = `https://wa.me/${WA_NUMBER}?text=${waMsg}`;
+        form.style.display = 'none';
+        successBox.style.display = 'block';
+      });
+    })();
+  </script>
 </body>
-
 </html>
